@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-11-30",
+    "file": "episodes/morning-news-2026-11-30-ec46470c.mp3",
+    "title": "Morgonnyheter – måndag 30 november 2026",
+    "headlines": [
+      "Riksdagen röstar om Kristersson som statsminister i dag",
+      "Centerpartiet säger ja efter splittrat beslut",
+      "Högern vinner valet i Spanien, Sánchez erkänner sig besegrad",
+      "Nya minattacker mot tankfartyg i Hormuzsundet",
+      "Dödliga ryska luftangrepp mot Ukraina",
+      "Kim Jong Un gör statsbesök i Kina",
+      "Jordbävning utlöser tsunamivarning i Alaska",
+      "Musikhjälpen startar i Linköping",
+      "Nvidias Jensen Huang förhörs av kongressen",
+      "OpenAI stämmer Apple tillbaka",
+      "SpaceX förnekar att Iran använt Starlink mot USA",
+      "DeepMind: AI hjälper till att förbättra Gemini",
+      "Rekord för Black Friday på nätet"
+    ],
+    "duration": 473,
+    "size": 5679116,
+    "pub": "2026-11-30T07:00:00+01:00",
+    "guid": "morning-news-2026-11-30-ec46470c"
+  },
+  {
     "date": "2026-11-27",
     "file": "episodes/morning-news-2026-11-27-68402145.mp3",
     "title": "Morgonnyheter – fredag 27 november 2026",
