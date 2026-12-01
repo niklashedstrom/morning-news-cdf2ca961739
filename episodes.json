@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-01",
+    "file": "episodes/morning-news-2026-12-01-646f2c7f.mp3",
+    "title": "Morgonnyheter – tisdag 1 december 2026",
+    "headlines": [
+      "Kristersson vald till statsminister – regeringsförklaring på fredag",
+      "Budgetdebatten i riksdagen börjar nästa vecka",
+      "Högerseger i Spaniens val – Sánchez erkänner nederlag",
+      "Sarkozys skuld fastställd i Libyenmålet",
+      "Zelenskyj säger nej till fredsavtal som som får Ukraina att betala",
+      "Rättegången mot Duterte inledd i Haag",
+      "Anthropic skjuter upp nästa AI-modell till januari",
+      "OpenAI föreslår också gränser för AI-utvecklingen",
+      "Apple skärper stämningen mot OpenAI-chef",
+      "Tesla och SpaceX närmar sig sammanslagning",
+      "AWS lanserar kontorsverktyg mot Microsoft",
+      "Nvidia ska spåra var AI-chippen hamnar",
+      "Spotify Wrapped släpps inom kort"
+    ],
+    "duration": 478,
+    "size": 5734412,
+    "pub": "2026-12-01T07:00:00+01:00",
+    "guid": "morning-news-2026-12-01-646f2c7f"
+  },
+  {
     "date": "2026-11-30",
     "file": "episodes/morning-news-2026-11-30-ec46470c.mp3",
     "title": "Morgonnyheter – måndag 30 november 2026",
