@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:06:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:05:57 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – onsdag 2 december 2026</title>
+      <description>• Kristerssons nya regering presenteras på fredag
+• Utrikesminister Malmer Stenergard lämnar politiken
+• Bensin och diesel cirka tre kronor dyrare per liter
+• Ryskt dagsanfall mot Kiev – minst fem döda
+• Kim Jong-un på första statsbesöket i Kina på 44 år
+• Internationell styrka kan gå in i Gaza i januari
+• Warren Buffett död, 96 år gammal
+• Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus
+• Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI
+• Jensen Huang förhörd av kongressen om Kina och chippsmuggling
+• SpaceX och Tesla närmar sig sammanslagning enligt WSJ
+• Google låter användare stoppa AI-träning på sökhistorik</description>
+      <content:encoded><![CDATA[<ul><li>Kristerssons nya regering presenteras på fredag</li><li>Utrikesminister Malmer Stenergard lämnar politiken</li><li>Bensin och diesel cirka tre kronor dyrare per liter</li><li>Ryskt dagsanfall mot Kiev – minst fem döda</li><li>Kim Jong-un på första statsbesöket i Kina på 44 år</li><li>Internationell styrka kan gå in i Gaza i januari</li><li>Warren Buffett död, 96 år gammal</li><li>Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus</li><li>Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI</li><li>Jensen Huang förhörd av kongressen om Kina och chippsmuggling</li><li>SpaceX och Tesla närmar sig sammanslagning enligt WSJ</li><li>Google låter användare stoppa AI-träning på sökhistorik</li></ul>]]></content:encoded>
+      <itunes:summary>• Kristerssons nya regering presenteras på fredag
+• Utrikesminister Malmer Stenergard lämnar politiken
+• Bensin och diesel cirka tre kronor dyrare per liter
+• Ryskt dagsanfall mot Kiev – minst fem döda
+• Kim Jong-un på första statsbesöket i Kina på 44 år
+• Internationell styrka kan gå in i Gaza i januari
+• Warren Buffett död, 96 år gammal
+• Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus
+• Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI
+• Jensen Huang förhörd av kongressen om Kina och chippsmuggling
+• SpaceX och Tesla närmar sig sammanslagning enligt WSJ
+• Google låter användare stoppa AI-träning på sökhistorik</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-02-f5db0891.mp3" length="5560748" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-02-f5db0891</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – tisdag 1 december 2026</title>
       <description>• Kristersson vald till statsminister – regeringsförklaring på fredag
