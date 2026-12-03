@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-03",
+    "file": "episodes/morning-news-2026-12-03-b5fea599.mp3",
+    "title": "Morgonnyheter – torsdag 3 december 2026",
+    "headlines": [
+      "Ministerlistan klar – ny regering presenteras på fredag",
+      "Forsmark 2 stoppad igen – halva kärnkraften står still",
+      "Nato oenigt om Polens krav att skjuta ner ryska robotar",
+      "November första månaden med två graders uppvärmning",
+      "Eisenkot jagar stöd för israelisk minoritetsregering",
+      "Huthirobot mot Riyadh – vrakdelar träffade kontorshus",
+      "Uppgifter: Trump söker ersättare för Hegseth",
+      "USA-myndigheter: AI-upptäckter påverkar kryptering",
+      "Jensen Huang utfrågas öppet i senaten i dag",
+      "Apple vinner patentstrid mot Optis i brittiska HD",
+      "Spotify Wrapped 2026 släppt",
+      "Jeff Deans Discovery Loop tar in 1,2 miljarder dollar"
+    ],
+    "duration": 463,
+    "size": 5553548,
+    "pub": "2026-12-03T07:00:00+01:00",
+    "guid": "morning-news-2026-12-03-b5fea599"
+  },
+  {
     "date": "2026-12-02",
     "file": "episodes/morning-news-2026-12-02-f5db0891.mp3",
     "title": "Morgonnyheter – onsdag 2 december 2026",

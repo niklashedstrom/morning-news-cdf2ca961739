@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:05:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:05:19 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – torsdag 3 december 2026</title>
+      <description>• Ministerlistan klar – ny regering presenteras på fredag
+• Forsmark 2 stoppad igen – halva kärnkraften står still
+• Nato oenigt om Polens krav att skjuta ner ryska robotar
+• November första månaden med två graders uppvärmning
+• Eisenkot jagar stöd för israelisk minoritetsregering
+• Huthirobot mot Riyadh – vrakdelar träffade kontorshus
+• Uppgifter: Trump söker ersättare för Hegseth
+• USA-myndigheter: AI-upptäckter påverkar kryptering
+• Jensen Huang utfrågas öppet i senaten i dag
+• Apple vinner patentstrid mot Optis i brittiska HD
+• Spotify Wrapped 2026 släppt
+• Jeff Deans Discovery Loop tar in 1,2 miljarder dollar</description>
+      <content:encoded><![CDATA[<ul><li>Ministerlistan klar – ny regering presenteras på fredag</li><li>Forsmark 2 stoppad igen – halva kärnkraften står still</li><li>Nato oenigt om Polens krav att skjuta ner ryska robotar</li><li>November första månaden med två graders uppvärmning</li><li>Eisenkot jagar stöd för israelisk minoritetsregering</li><li>Huthirobot mot Riyadh – vrakdelar träffade kontorshus</li><li>Uppgifter: Trump söker ersättare för Hegseth</li><li>USA-myndigheter: AI-upptäckter påverkar kryptering</li><li>Jensen Huang utfrågas öppet i senaten i dag</li><li>Apple vinner patentstrid mot Optis i brittiska HD</li><li>Spotify Wrapped 2026 släppt</li><li>Jeff Deans Discovery Loop tar in 1,2 miljarder dollar</li></ul>]]></content:encoded>
+      <itunes:summary>• Ministerlistan klar – ny regering presenteras på fredag
+• Forsmark 2 stoppad igen – halva kärnkraften står still
+• Nato oenigt om Polens krav att skjuta ner ryska robotar
+• November första månaden med två graders uppvärmning
+• Eisenkot jagar stöd för israelisk minoritetsregering
+• Huthirobot mot Riyadh – vrakdelar träffade kontorshus
+• Uppgifter: Trump söker ersättare för Hegseth
+• USA-myndigheter: AI-upptäckter påverkar kryptering
+• Jensen Huang utfrågas öppet i senaten i dag
+• Apple vinner patentstrid mot Optis i brittiska HD
+• Spotify Wrapped 2026 släppt
+• Jeff Deans Discovery Loop tar in 1,2 miljarder dollar</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-03-b5fea599.mp3" length="5553548" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-03-b5fea599</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – onsdag 2 december 2026</title>
       <description>• Kristerssons nya regering presenteras på fredag
