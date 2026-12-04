@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-04",
+    "file": "episodes/morning-news-2026-12-04-0547512a.mp3",
+    "title": "Morgonnyheter – fredag 4 december 2026",
+    "headlines": [
+      "Kristersson presenterar ny regering – budgetstrid väntar",
+      "Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad",
+      "Eisenkot närmar sig regeringsbildning i Israel",
+      "Iran: tankfartyg gick på mina vid Hormuzsundet",
+      "NSA och techjättar varnar: byt till kvantsäker kryptering",
+      "Bitcoin rasar nästan 14 procent",
+      "Jensen Huang medger att Nvidia-chipp smugglats till Kina",
+      "Tesla och SpaceX: ingen överenskommelse om sammanslagning än"
+    ],
+    "duration": 438,
+    "size": 5259212,
+    "pub": "2026-12-04T07:00:00+01:00",
+    "guid": "morning-news-2026-12-04-0547512a"
+  },
+  {
     "date": "2026-12-03",
     "file": "episodes/morning-news-2026-12-03-b5fea599.mp3",
     "title": "Morgonnyheter – torsdag 3 december 2026",

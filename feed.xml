@@ -6,13 +6,39 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:05:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:59:36 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – fredag 4 december 2026</title>
+      <description>• Kristersson presenterar ny regering – budgetstrid väntar
+• Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad
+• Eisenkot närmar sig regeringsbildning i Israel
+• Iran: tankfartyg gick på mina vid Hormuzsundet
+• NSA och techjättar varnar: byt till kvantsäker kryptering
+• Bitcoin rasar nästan 14 procent
+• Jensen Huang medger att Nvidia-chipp smugglats till Kina
+• Tesla och SpaceX: ingen överenskommelse om sammanslagning än</description>
+      <content:encoded><![CDATA[<ul><li>Kristersson presenterar ny regering – budgetstrid väntar</li><li>Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad</li><li>Eisenkot närmar sig regeringsbildning i Israel</li><li>Iran: tankfartyg gick på mina vid Hormuzsundet</li><li>NSA och techjättar varnar: byt till kvantsäker kryptering</li><li>Bitcoin rasar nästan 14 procent</li><li>Jensen Huang medger att Nvidia-chipp smugglats till Kina</li><li>Tesla och SpaceX: ingen överenskommelse om sammanslagning än</li></ul>]]></content:encoded>
+      <itunes:summary>• Kristersson presenterar ny regering – budgetstrid väntar
+• Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad
+• Eisenkot närmar sig regeringsbildning i Israel
+• Iran: tankfartyg gick på mina vid Hormuzsundet
+• NSA och techjättar varnar: byt till kvantsäker kryptering
+• Bitcoin rasar nästan 14 procent
+• Jensen Huang medger att Nvidia-chipp smugglats till Kina
+• Tesla och SpaceX: ingen överenskommelse om sammanslagning än</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-04-0547512a.mp3" length="5259212" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-04-0547512a</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – torsdag 3 december 2026</title>
       <description>• Ministerlistan klar – ny regering presenteras på fredag
