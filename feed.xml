@@ -6,13 +6,49 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:59:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:04:35 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – måndag 7 december 2026</title>
+      <description>• Budgeten väntas gå igenom på onsdag trots helgens förvirring
+• Krav på att Magdalena Andersson avgår
+• 15-årig pojke skjuten till döds i Jordbro
+• Säpo utreder intrång i Ebba Buschs hem
+• Musikhjälpen slog rekord med över 71 miljoner
+• Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut
+• Zelenskyj vill att USA byter taktik mot Ryssland
+• Fed väntas höja räntan på onsdag
+• LG Energy Solution stoppar all produktion efter cyberattack
+• AI-modeller hittade svagheter i internets kryptering
+• Nvidia-skandalen: inga bevis för brott men utredningen fortsätter
+• Meta har stängt 1,5 miljoner konton för australiska barn
+• Tidal tar bort 29 miljoner AI-låtar</description>
+      <content:encoded><![CDATA[<ul><li>Budgeten väntas gå igenom på onsdag trots helgens förvirring</li><li>Krav på att Magdalena Andersson avgår</li><li>15-årig pojke skjuten till döds i Jordbro</li><li>Säpo utreder intrång i Ebba Buschs hem</li><li>Musikhjälpen slog rekord med över 71 miljoner</li><li>Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut</li><li>Zelenskyj vill att USA byter taktik mot Ryssland</li><li>Fed väntas höja räntan på onsdag</li><li>LG Energy Solution stoppar all produktion efter cyberattack</li><li>AI-modeller hittade svagheter i internets kryptering</li><li>Nvidia-skandalen: inga bevis för brott men utredningen fortsätter</li><li>Meta har stängt 1,5 miljoner konton för australiska barn</li><li>Tidal tar bort 29 miljoner AI-låtar</li></ul>]]></content:encoded>
+      <itunes:summary>• Budgeten väntas gå igenom på onsdag trots helgens förvirring
+• Krav på att Magdalena Andersson avgår
+• 15-årig pojke skjuten till döds i Jordbro
+• Säpo utreder intrång i Ebba Buschs hem
+• Musikhjälpen slog rekord med över 71 miljoner
+• Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut
+• Zelenskyj vill att USA byter taktik mot Ryssland
+• Fed väntas höja räntan på onsdag
+• LG Energy Solution stoppar all produktion efter cyberattack
+• AI-modeller hittade svagheter i internets kryptering
+• Nvidia-skandalen: inga bevis för brott men utredningen fortsätter
+• Meta har stängt 1,5 miljoner konton för australiska barn
+• Tidal tar bort 29 miljoner AI-låtar</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-07-a136a75b.mp3" length="5178284" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-07-a136a75b</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – fredag 4 december 2026</title>
       <description>• Kristersson presenterar ny regering – budgetstrid väntar
