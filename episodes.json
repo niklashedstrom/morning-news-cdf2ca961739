@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-08",
+    "file": "episodes/morning-news-2026-12-08-c224ffb8.mp3",
+    "title": "Morgonnyheter – tisdag 8 december 2026",
+    "headlines": [
+      "Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder",
+      "Stegras långivare tar in krisrådgivare",
+      "Pojke skjuten till döds i Jordbro",
+      "Zelenskyj leder toppmöte om civilt försvar i Finland",
+      "Eisenkot bildar regering i Israel – förtroendeomröstning väntar",
+      "Amerikanskt F-16 sköts ned av eget flyg vid Hormuz",
+      "Fed ger räntebesked på onsdag",
+      "Tesla och SpaceX avbryter fusionssamtal",
+      "AI hittar svaghet i kryptering – Bitcoin skakas",
+      "Nvidia skjuter upp rapport efter brister i kontrollerna",
+      "YouTube slutar betala för AI-musik",
+      "Storbritannien förbjuder sociala medier för under 16",
+      "Cyberattack stoppade LG:s batterifabriker"
+    ],
+    "duration": 420,
+    "size": 5038604,
+    "pub": "2026-12-08T07:00:00+01:00",
+    "guid": "morning-news-2026-12-08-c224ffb8"
+  },
+  {
     "date": "2026-12-07",
     "file": "episodes/morning-news-2026-12-07-a136a75b.mp3",
     "title": "Morgonnyheter – måndag 7 december 2026",
@@ -284,28 +308,5 @@
     "size": 4585868,
     "pub": "2026-11-19T07:00:00+01:00",
     "guid": "morning-news-2026-11-19-062528b6"
-  },
-  {
-    "date": "2026-11-18",
-    "file": "episodes/morning-news-2026-11-18-05b6250e.mp3",
-    "title": "Morgonnyheter – onsdag 18 november 2026",
-    "headlines": [
-      "Moderaterna går om Socialdemokraterna i Novus – regeringsfrågan fortsatt låst",
-      "Talmannen: ny regering eller extraval före jul",
-      "USA anfaller Qeshm efter iranska drönare mot Bahrain – minor i Hormuzsundet",
-      "Fredsstyrelsen varnar: vapenvilan i Gaza kan bryta samman",
-      "Europa ansluter till nya Ukrainaförhandlingar",
-      "Trump i Asien inför möten med Xi och Putin",
-      "Rubio: inga bevis för samband mellan USA:s tekniska haverier",
-      "COP31: utkast om fossil utfasning möter motstånd",
-      "Nvidia slår förväntningarna i första rapporten efter Huang",
-      "Kalifornien stämmer OpenAI efter Hugging Face-intrånget",
-      "Klarna växer men går fortfarande med förlust",
-      "SpaceX leasar Nvidia-chip för omkring 40 miljarder dollar"
-    ],
-    "duration": 481,
-    "size": 5768972,
-    "pub": "2026-11-18T07:00:00+01:00",
-    "guid": "morning-news-2026-11-18-05b6250e"
   }
 ]

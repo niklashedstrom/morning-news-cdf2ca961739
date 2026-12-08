@@ -6,13 +6,49 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:04:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:59:59 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – tisdag 8 december 2026</title>
+      <description>• Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder
+• Stegras långivare tar in krisrådgivare
+• Pojke skjuten till döds i Jordbro
+• Zelenskyj leder toppmöte om civilt försvar i Finland
+• Eisenkot bildar regering i Israel – förtroendeomröstning väntar
+• Amerikanskt F-16 sköts ned av eget flyg vid Hormuz
+• Fed ger räntebesked på onsdag
+• Tesla och SpaceX avbryter fusionssamtal
+• AI hittar svaghet i kryptering – Bitcoin skakas
+• Nvidia skjuter upp rapport efter brister i kontrollerna
+• YouTube slutar betala för AI-musik
+• Storbritannien förbjuder sociala medier för under 16
+• Cyberattack stoppade LG:s batterifabriker</description>
+      <content:encoded><![CDATA[<ul><li>Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder</li><li>Stegras långivare tar in krisrådgivare</li><li>Pojke skjuten till döds i Jordbro</li><li>Zelenskyj leder toppmöte om civilt försvar i Finland</li><li>Eisenkot bildar regering i Israel – förtroendeomröstning väntar</li><li>Amerikanskt F-16 sköts ned av eget flyg vid Hormuz</li><li>Fed ger räntebesked på onsdag</li><li>Tesla och SpaceX avbryter fusionssamtal</li><li>AI hittar svaghet i kryptering – Bitcoin skakas</li><li>Nvidia skjuter upp rapport efter brister i kontrollerna</li><li>YouTube slutar betala för AI-musik</li><li>Storbritannien förbjuder sociala medier för under 16</li><li>Cyberattack stoppade LG:s batterifabriker</li></ul>]]></content:encoded>
+      <itunes:summary>• Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder
+• Stegras långivare tar in krisrådgivare
+• Pojke skjuten till döds i Jordbro
+• Zelenskyj leder toppmöte om civilt försvar i Finland
+• Eisenkot bildar regering i Israel – förtroendeomröstning väntar
+• Amerikanskt F-16 sköts ned av eget flyg vid Hormuz
+• Fed ger räntebesked på onsdag
+• Tesla och SpaceX avbryter fusionssamtal
+• AI hittar svaghet i kryptering – Bitcoin skakas
+• Nvidia skjuter upp rapport efter brister i kontrollerna
+• YouTube slutar betala för AI-musik
+• Storbritannien förbjuder sociala medier för under 16
+• Cyberattack stoppade LG:s batterifabriker</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-08-c224ffb8.mp3" length="5038604" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-08-c224ffb8</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – måndag 7 december 2026</title>
       <description>• Budgeten väntas gå igenom på onsdag trots helgens förvirring
@@ -426,40 +462,6 @@
       <guid isPermaLink="false">morning-news-2026-11-19-062528b6</guid>
       <pubDate>Thu, 19 Nov 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:06:22</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – onsdag 18 november 2026</title>
-      <description>• Moderaterna går om Socialdemokraterna i Novus – regeringsfrågan fortsatt låst
-• Talmannen: ny regering eller extraval före jul
-• USA anfaller Qeshm efter iranska drönare mot Bahrain – minor i Hormuzsundet
-• Fredsstyrelsen varnar: vapenvilan i Gaza kan bryta samman
-• Europa ansluter till nya Ukrainaförhandlingar
-• Trump i Asien inför möten med Xi och Putin
-• Rubio: inga bevis för samband mellan USA:s tekniska haverier
-• COP31: utkast om fossil utfasning möter motstånd
-• Nvidia slår förväntningarna i första rapporten efter Huang
-• Kalifornien stämmer OpenAI efter Hugging Face-intrånget
-• Klarna växer men går fortfarande med förlust
-• SpaceX leasar Nvidia-chip för omkring 40 miljarder dollar</description>
-      <content:encoded><![CDATA[<ul><li>Moderaterna går om Socialdemokraterna i Novus – regeringsfrågan fortsatt låst</li><li>Talmannen: ny regering eller extraval före jul</li><li>USA anfaller Qeshm efter iranska drönare mot Bahrain – minor i Hormuzsundet</li><li>Fredsstyrelsen varnar: vapenvilan i Gaza kan bryta samman</li><li>Europa ansluter till nya Ukrainaförhandlingar</li><li>Trump i Asien inför möten med Xi och Putin</li><li>Rubio: inga bevis för samband mellan USA:s tekniska haverier</li><li>COP31: utkast om fossil utfasning möter motstånd</li><li>Nvidia slår förväntningarna i första rapporten efter Huang</li><li>Kalifornien stämmer OpenAI efter Hugging Face-intrånget</li><li>Klarna växer men går fortfarande med förlust</li><li>SpaceX leasar Nvidia-chip för omkring 40 miljarder dollar</li></ul>]]></content:encoded>
-      <itunes:summary>• Moderaterna går om Socialdemokraterna i Novus – regeringsfrågan fortsatt låst
-• Talmannen: ny regering eller extraval före jul
-• USA anfaller Qeshm efter iranska drönare mot Bahrain – minor i Hormuzsundet
-• Fredsstyrelsen varnar: vapenvilan i Gaza kan bryta samman
-• Europa ansluter till nya Ukrainaförhandlingar
-• Trump i Asien inför möten med Xi och Putin
-• Rubio: inga bevis för samband mellan USA:s tekniska haverier
-• COP31: utkast om fossil utfasning möter motstånd
-• Nvidia slår förväntningarna i första rapporten efter Huang
-• Kalifornien stämmer OpenAI efter Hugging Face-intrånget
-• Klarna växer men går fortfarande med förlust
-• SpaceX leasar Nvidia-chip för omkring 40 miljarder dollar</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-18-05b6250e.mp3" length="5768972" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-18-05b6250e</guid>
-      <pubDate>Wed, 18 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:08:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
