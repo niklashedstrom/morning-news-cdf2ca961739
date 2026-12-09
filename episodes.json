@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-09",
+    "file": "episodes/morning-news-2026-12-09-f6af3ae2.mp3",
+    "title": "Morgonnyheter – onsdag 9 december 2026",
+    "headlines": [
+      "Riksdagen röstar om övergångsbudgeten i dag",
+      "Man åtalas för Irankopplade terrorplaner mot synagoga i Malmö",
+      "AfD leder en tysk delstat för första gången",
+      "Iran påstår minsprängningar i Hormuzsundet – USA förnekar",
+      "Fed väntas höja räntan – nedstängningshot i USA",
+      "Nya ryska drönarattacker mot Ukraina",
+      "New York Times stämmer Musks AI-bolag över Grok",
+      "Tesla och SpaceX avbryter fusionssamtal – Teslaaktien rasar",
+      "Nvidia granskas i Washington",
+      "Meta lanserar AI-agenten Muse i EU",
+      "DoorDash drabbat av jätteintrång",
+      "Nasa släpper första bilderna från Romanteleskopet"
+    ],
+    "duration": 488,
+    "size": 5853932,
+    "pub": "2026-12-09T07:00:00+01:00",
+    "guid": "morning-news-2026-12-09-f6af3ae2"
+  },
+  {
     "date": "2026-12-08",
     "file": "episodes/morning-news-2026-12-08-c224ffb8.mp3",
     "title": "Morgonnyheter – tisdag 8 december 2026",
@@ -288,25 +311,5 @@
     "size": 5983532,
     "pub": "2026-11-20T07:00:00+01:00",
     "guid": "morning-news-2026-11-20-c1452768"
-  },
-  {
-    "date": "2026-11-19",
-    "file": "episodes/morning-news-2026-11-19-062528b6.mp3",
-    "title": "Morgonnyheter – torsdag 19 november 2026",
-    "headlines": [
-      "C har fullt fokus på Andersson – Kristersson lockar med strandskydd",
-      "Iran angriper amerikansk bas i Kuwait och mål i Bahrain",
-      "Trump, Xi och Putin möts i Shenzhen",
-      "Dödliga ryska angrepp mot Odessa efter attacken mot Krimbron",
-      "Anthropic prissätter rekordstor börsintroduktion",
-      "Nvidia slår förväntningarna trots vd-kris",
-      "Openai lanserar GPT-6.2 Astra och Sol",
-      "Microsoft bygger in Word, Excel och Powerpoint i Copilot",
-      "Volvo Cars stryker 2 500 jobb"
-    ],
-    "duration": 382,
-    "size": 4585868,
-    "pub": "2026-11-19T07:00:00+01:00",
-    "guid": "morning-news-2026-11-19-062528b6"
   }
 ]
