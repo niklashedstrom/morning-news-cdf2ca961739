@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-10",
+    "file": "episodes/morning-news-2026-12-10-0c28675d.mp3",
+    "title": "Morgonnyheter – torsdag 10 december 2026",
+    "headlines": [
+      "Riksdagen klubbade budgetramarna med SD:s stöd",
+      "EU:s energiministrar diskuterar lägre nätavgifter",
+      "Nobeldagen i Stockholm och Oslo",
+      "Knesset röstar om Eisenkot-regering som kan fälla Netanyahu",
+      "Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul",
+      "USA:s representanthus röstade för tillfällig budget",
+      "WHO vill ha vapenvila för att stoppa ebola i Kongo",
+      "Anthropic förbjuder Claude att knäcka kryptering",
+      "Nvidia i blåsväder om Kina – Huang förhörs i kongressen",
+      "Brittisk utredning mot Meta om AI-agenter på Whatsapp",
+      "Google lanserar bildmodellen Nano Banana 3",
+      "Spotify skär ner 5 procent av personalen"
+    ],
+    "duration": 473,
+    "size": 5676524,
+    "pub": "2026-12-10T07:00:00+01:00",
+    "guid": "morning-news-2026-12-10-0c28675d"
+  },
+  {
     "date": "2026-12-09",
     "file": "episodes/morning-news-2026-12-09-f6af3ae2.mp3",
     "title": "Morgonnyheter – onsdag 9 december 2026",
@@ -287,29 +310,5 @@
     "size": 5717420,
     "pub": "2026-11-23T07:00:00+01:00",
     "guid": "morning-news-2026-11-23-2ee460af"
-  },
-  {
-    "date": "2026-11-20",
-    "file": "episodes/morning-news-2026-11-20-c1452768.mp3",
-    "title": "Morgonnyheter – fredag 20 november 2026",
-    "headlines": [
-      "S totalpaket möter kritik från Centern",
-      "KU går vidare med Landerholmaffären",
-      "Trump, Xi och Putin enades om fredsförklaring i fyra punkter",
-      "Ryska angrepp skadade ambassader i Kiev",
-      "FN-domstol: Myanmar begick folkmord på rohingyer",
-      "Tidig start på influensasäsongen",
-      "Anthropic steg 17 procent i rekorddebut",
-      "Nvidia stoppar AI-chip till Kina",
-      "Google lanserar Gemini 4 Neon och öppnar Genie 4",
-      "Openai använder AI för att konstruera chip",
-      "Palo Alto Networks köper Applied Compute",
-      "Banker lägger ansvaret för AI-agenter på kunderna",
-      "Norwegian drabbat av dataintrång"
-    ],
-    "duration": 499,
-    "size": 5983532,
-    "pub": "2026-11-20T07:00:00+01:00",
-    "guid": "morning-news-2026-11-20-c1452768"
   }
 ]

@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:06:26 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – torsdag 10 december 2026</title>
+      <description>• Riksdagen klubbade budgetramarna med SD:s stöd
+• EU:s energiministrar diskuterar lägre nätavgifter
+• Nobeldagen i Stockholm och Oslo
+• Knesset röstar om Eisenkot-regering som kan fälla Netanyahu
+• Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul
+• USA:s representanthus röstade för tillfällig budget
+• WHO vill ha vapenvila för att stoppa ebola i Kongo
+• Anthropic förbjuder Claude att knäcka kryptering
+• Nvidia i blåsväder om Kina – Huang förhörs i kongressen
+• Brittisk utredning mot Meta om AI-agenter på Whatsapp
+• Google lanserar bildmodellen Nano Banana 3
+• Spotify skär ner 5 procent av personalen</description>
+      <content:encoded><![CDATA[<ul><li>Riksdagen klubbade budgetramarna med SD:s stöd</li><li>EU:s energiministrar diskuterar lägre nätavgifter</li><li>Nobeldagen i Stockholm och Oslo</li><li>Knesset röstar om Eisenkot-regering som kan fälla Netanyahu</li><li>Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul</li><li>USA:s representanthus röstade för tillfällig budget</li><li>WHO vill ha vapenvila för att stoppa ebola i Kongo</li><li>Anthropic förbjuder Claude att knäcka kryptering</li><li>Nvidia i blåsväder om Kina – Huang förhörs i kongressen</li><li>Brittisk utredning mot Meta om AI-agenter på Whatsapp</li><li>Google lanserar bildmodellen Nano Banana 3</li><li>Spotify skär ner 5 procent av personalen</li></ul>]]></content:encoded>
+      <itunes:summary>• Riksdagen klubbade budgetramarna med SD:s stöd
+• EU:s energiministrar diskuterar lägre nätavgifter
+• Nobeldagen i Stockholm och Oslo
+• Knesset röstar om Eisenkot-regering som kan fälla Netanyahu
+• Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul
+• USA:s representanthus röstade för tillfällig budget
+• WHO vill ha vapenvila för att stoppa ebola i Kongo
+• Anthropic förbjuder Claude att knäcka kryptering
+• Nvidia i blåsväder om Kina – Huang förhörs i kongressen
+• Brittisk utredning mot Meta om AI-agenter på Whatsapp
+• Google lanserar bildmodellen Nano Banana 3
+• Spotify skär ner 5 procent av personalen</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-10-0c28675d.mp3" length="5676524" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-10-0c28675d</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – onsdag 9 december 2026</title>
       <description>• Riksdagen röstar om övergångsbudgeten i dag
@@ -432,42 +466,6 @@
       <guid isPermaLink="false">morning-news-2026-11-23-2ee460af</guid>
       <pubDate>Mon, 23 Nov 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:56</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – fredag 20 november 2026</title>
-      <description>• S totalpaket möter kritik från Centern
-• KU går vidare med Landerholmaffären
-• Trump, Xi och Putin enades om fredsförklaring i fyra punkter
-• Ryska angrepp skadade ambassader i Kiev
-• FN-domstol: Myanmar begick folkmord på rohingyer
-• Tidig start på influensasäsongen
-• Anthropic steg 17 procent i rekorddebut
-• Nvidia stoppar AI-chip till Kina
-• Google lanserar Gemini 4 Neon och öppnar Genie 4
-• Openai använder AI för att konstruera chip
-• Palo Alto Networks köper Applied Compute
-• Banker lägger ansvaret för AI-agenter på kunderna
-• Norwegian drabbat av dataintrång</description>
-      <content:encoded><![CDATA[<ul><li>S totalpaket möter kritik från Centern</li><li>KU går vidare med Landerholmaffären</li><li>Trump, Xi och Putin enades om fredsförklaring i fyra punkter</li><li>Ryska angrepp skadade ambassader i Kiev</li><li>FN-domstol: Myanmar begick folkmord på rohingyer</li><li>Tidig start på influensasäsongen</li><li>Anthropic steg 17 procent i rekorddebut</li><li>Nvidia stoppar AI-chip till Kina</li><li>Google lanserar Gemini 4 Neon och öppnar Genie 4</li><li>Openai använder AI för att konstruera chip</li><li>Palo Alto Networks köper Applied Compute</li><li>Banker lägger ansvaret för AI-agenter på kunderna</li><li>Norwegian drabbat av dataintrång</li></ul>]]></content:encoded>
-      <itunes:summary>• S totalpaket möter kritik från Centern
-• KU går vidare med Landerholmaffären
-• Trump, Xi och Putin enades om fredsförklaring i fyra punkter
-• Ryska angrepp skadade ambassader i Kiev
-• FN-domstol: Myanmar begick folkmord på rohingyer
-• Tidig start på influensasäsongen
-• Anthropic steg 17 procent i rekorddebut
-• Nvidia stoppar AI-chip till Kina
-• Google lanserar Gemini 4 Neon och öppnar Genie 4
-• Openai använder AI för att konstruera chip
-• Palo Alto Networks köper Applied Compute
-• Banker lägger ansvaret för AI-agenter på kunderna
-• Norwegian drabbat av dataintrång</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-20-c1452768.mp3" length="5983532" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-20-c1452768</guid>
-      <pubDate>Fri, 20 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:08:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
