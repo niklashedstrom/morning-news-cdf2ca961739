@@ -6,13 +6,43 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:06:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:07:03 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – fredag 11 december 2026</title>
+      <description>• Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten
+• Putin hävdar stora erövringar i Ukraina på årliga presskonferensen
+• Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro
+• Två miljarder till nytt energistöd för hushåll
+• Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset
+• Anthropics Dario Amodei utsedd till årets person av Time
+• Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning
+• Spotify varslar 400 anställda
+• Google rullar ut Gemini-agenten till företag globalt
+• Rivian visar förarlösa D2 för Uber</description>
+      <content:encoded><![CDATA[<ul><li>Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten</li><li>Putin hävdar stora erövringar i Ukraina på årliga presskonferensen</li><li>Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro</li><li>Två miljarder till nytt energistöd för hushåll</li><li>Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset</li><li>Anthropics Dario Amodei utsedd till årets person av Time</li><li>Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning</li><li>Spotify varslar 400 anställda</li><li>Google rullar ut Gemini-agenten till företag globalt</li><li>Rivian visar förarlösa D2 för Uber</li></ul>]]></content:encoded>
+      <itunes:summary>• Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten
+• Putin hävdar stora erövringar i Ukraina på årliga presskonferensen
+• Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro
+• Två miljarder till nytt energistöd för hushåll
+• Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset
+• Anthropics Dario Amodei utsedd till årets person av Time
+• Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning
+• Spotify varslar 400 anställda
+• Google rullar ut Gemini-agenten till företag globalt
+• Rivian visar förarlösa D2 för Uber</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-11-fb656182.mp3" length="5547788" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-11-fb656182</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – torsdag 10 december 2026</title>
       <description>• Riksdagen klubbade budgetramarna med SD:s stöd
@@ -432,40 +462,6 @@
       <guid isPermaLink="false">morning-news-2026-11-24-7faf1ffc</guid>
       <pubDate>Tue, 24 Nov 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:05</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – måndag 23 november 2026</title>
-      <description>• S nytt bud till V – får snabbt nej
-• COP31 slutade utan klimatavtal
-• Minst sex döda i ryska angrepp mot Kievregionen
-• Ryskt fartyg skadat i misstänkt drönarattack i Libyen
-• Orange snövarning i norra Uppland
-• AI-oron fortsätter – kraftiga börsfall i Asien
-• Servertillverkare höjer priser med upp till 45 procent
-• Anthropic-matematiker: Riemannhypotesen bevisad med Claude
-• Amazon nära köp av Decart för 7,5 miljarder dollar
-• Tesla rullar ut FSD version 15
-• Sydkoreas utbildningsminister avgår efter AI-fusk
-• Signal blockerar skärmdumpar mot AI-agenter</description>
-      <content:encoded><![CDATA[<ul><li>S nytt bud till V – får snabbt nej</li><li>COP31 slutade utan klimatavtal</li><li>Minst sex döda i ryska angrepp mot Kievregionen</li><li>Ryskt fartyg skadat i misstänkt drönarattack i Libyen</li><li>Orange snövarning i norra Uppland</li><li>AI-oron fortsätter – kraftiga börsfall i Asien</li><li>Servertillverkare höjer priser med upp till 45 procent</li><li>Anthropic-matematiker: Riemannhypotesen bevisad med Claude</li><li>Amazon nära köp av Decart för 7,5 miljarder dollar</li><li>Tesla rullar ut FSD version 15</li><li>Sydkoreas utbildningsminister avgår efter AI-fusk</li><li>Signal blockerar skärmdumpar mot AI-agenter</li></ul>]]></content:encoded>
-      <itunes:summary>• S nytt bud till V – får snabbt nej
-• COP31 slutade utan klimatavtal
-• Minst sex döda i ryska angrepp mot Kievregionen
-• Ryskt fartyg skadat i misstänkt drönarattack i Libyen
-• Orange snövarning i norra Uppland
-• AI-oron fortsätter – kraftiga börsfall i Asien
-• Servertillverkare höjer priser med upp till 45 procent
-• Anthropic-matematiker: Riemannhypotesen bevisad med Claude
-• Amazon nära köp av Decart för 7,5 miljarder dollar
-• Tesla rullar ut FSD version 15
-• Sydkoreas utbildningsminister avgår efter AI-fusk
-• Signal blockerar skärmdumpar mot AI-agenter</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-23-2ee460af.mp3" length="5717420" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-23-2ee460af</guid>
-      <pubDate>Mon, 23 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
