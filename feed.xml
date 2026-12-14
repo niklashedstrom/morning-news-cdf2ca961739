@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:07:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:13:07 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – måndag 14 december 2026</title>
+      <description>• G20-toppmötet i Miami inleds – Xi och Trump möts
+• Vapenvilor över helgerna och stor fångutväxling i Ukrainakriget
+• Minst 61 döda i jordbävning i Kina
+• Explosionerna i Serbien – orsaken fortfarande oklar
+• Regeringen vill stoppa höjningen av elskatten
+• Nordea spår högre bolåneräntor – räntebesked på onsdag
+• Influensan ökar kraftigt inför jul
+• Azure-avbrott tvingade IndiGo att ställa in över 270 flyg
+• Störningar i Whatsapp, Instagram och Facebook
+• Open AI publicerar AI-genererat bevis för Riemannhypotesen
+• AI-drivna it-attacker drabbar företag i USA och Asien
+• Deepmind lanserar AlphaFold Kinome</description>
+      <content:encoded><![CDATA[<ul><li>G20-toppmötet i Miami inleds – Xi och Trump möts</li><li>Vapenvilor över helgerna och stor fångutväxling i Ukrainakriget</li><li>Minst 61 döda i jordbävning i Kina</li><li>Explosionerna i Serbien – orsaken fortfarande oklar</li><li>Regeringen vill stoppa höjningen av elskatten</li><li>Nordea spår högre bolåneräntor – räntebesked på onsdag</li><li>Influensan ökar kraftigt inför jul</li><li>Azure-avbrott tvingade IndiGo att ställa in över 270 flyg</li><li>Störningar i Whatsapp, Instagram och Facebook</li><li>Open AI publicerar AI-genererat bevis för Riemannhypotesen</li><li>AI-drivna it-attacker drabbar företag i USA och Asien</li><li>Deepmind lanserar AlphaFold Kinome</li></ul>]]></content:encoded>
+      <itunes:summary>• G20-toppmötet i Miami inleds – Xi och Trump möts
+• Vapenvilor över helgerna och stor fångutväxling i Ukrainakriget
+• Minst 61 döda i jordbävning i Kina
+• Explosionerna i Serbien – orsaken fortfarande oklar
+• Regeringen vill stoppa höjningen av elskatten
+• Nordea spår högre bolåneräntor – räntebesked på onsdag
+• Influensan ökar kraftigt inför jul
+• Azure-avbrott tvingade IndiGo att ställa in över 270 flyg
+• Störningar i Whatsapp, Instagram och Facebook
+• Open AI publicerar AI-genererat bevis för Riemannhypotesen
+• AI-drivna it-attacker drabbar företag i USA och Asien
+• Deepmind lanserar AlphaFold Kinome</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-14-2a1aca95.mp3" length="5829740" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-14-2a1aca95</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:08:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – fredag 11 december 2026</title>
       <description>• Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten
@@ -434,34 +468,6 @@
       <guid isPermaLink="false">morning-news-2026-11-25-21ff1131</guid>
       <pubDate>Wed, 25 Nov 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:08:05</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – tisdag 24 november 2026</title>
-      <description>• Centerpartiet återupptar samtal med M, KD och L
-• Tre tankfartyg i brand efter minor i Hormuzsundet
-• Ukraina sänkte ryskt krigsfartyg i Libyen
-• Strider hindrar ebolaarbetet i Kongo-Kinshasa
-• Jensen Huang återinsatt som Nvidias vd – aktien rusade 31 procent
-• CrowdStrike köper Zscaler för 44 miljarder dollar
-• Virginia och Oregon stämmer xAI över Grok
-• Amazon köper Decarts teknik för 7,5 miljarder dollar
-• DeepMinds AI-agenter hittar effektivare kvantalgoritmer</description>
-      <content:encoded><![CDATA[<ul><li>Centerpartiet återupptar samtal med M, KD och L</li><li>Tre tankfartyg i brand efter minor i Hormuzsundet</li><li>Ukraina sänkte ryskt krigsfartyg i Libyen</li><li>Strider hindrar ebolaarbetet i Kongo-Kinshasa</li><li>Jensen Huang återinsatt som Nvidias vd – aktien rusade 31 procent</li><li>CrowdStrike köper Zscaler för 44 miljarder dollar</li><li>Virginia och Oregon stämmer xAI över Grok</li><li>Amazon köper Decarts teknik för 7,5 miljarder dollar</li><li>DeepMinds AI-agenter hittar effektivare kvantalgoritmer</li></ul>]]></content:encoded>
-      <itunes:summary>• Centerpartiet återupptar samtal med M, KD och L
-• Tre tankfartyg i brand efter minor i Hormuzsundet
-• Ukraina sänkte ryskt krigsfartyg i Libyen
-• Strider hindrar ebolaarbetet i Kongo-Kinshasa
-• Jensen Huang återinsatt som Nvidias vd – aktien rusade 31 procent
-• CrowdStrike köper Zscaler för 44 miljarder dollar
-• Virginia och Oregon stämmer xAI över Grok
-• Amazon köper Decarts teknik för 7,5 miljarder dollar
-• DeepMinds AI-agenter hittar effektivare kvantalgoritmer</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-24-7faf1ffc.mp3" length="5097932" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-24-7faf1ffc</guid>
-      <pubDate>Tue, 24 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

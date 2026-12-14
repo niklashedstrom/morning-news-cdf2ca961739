@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-14",
+    "file": "episodes/morning-news-2026-12-14-2a1aca95.mp3",
+    "title": "Morgonnyheter – måndag 14 december 2026",
+    "headlines": [
+      "G20-toppmötet i Miami inleds – Xi och Trump möts",
+      "Vapenvilor över helgerna och stor fångutväxling i Ukrainakriget",
+      "Minst 61 döda i jordbävning i Kina",
+      "Explosionerna i Serbien – orsaken fortfarande oklar",
+      "Regeringen vill stoppa höjningen av elskatten",
+      "Nordea spår högre bolåneräntor – räntebesked på onsdag",
+      "Influensan ökar kraftigt inför jul",
+      "Azure-avbrott tvingade IndiGo att ställa in över 270 flyg",
+      "Störningar i Whatsapp, Instagram och Facebook",
+      "Open AI publicerar AI-genererat bevis för Riemannhypotesen",
+      "AI-drivna it-attacker drabbar företag i USA och Asien",
+      "Deepmind lanserar AlphaFold Kinome"
+    ],
+    "duration": 486,
+    "size": 5829740,
+    "pub": "2026-12-14T07:00:00+01:00",
+    "guid": "morning-news-2026-12-14-2a1aca95"
+  },
+  {
     "date": "2026-12-11",
     "file": "episodes/morning-news-2026-12-11-fb656182.mp3",
     "title": "Morgonnyheter – fredag 11 december 2026",
@@ -288,25 +311,5 @@
     "size": 5825420,
     "pub": "2026-11-25T07:00:00+01:00",
     "guid": "morning-news-2026-11-25-21ff1131"
-  },
-  {
-    "date": "2026-11-24",
-    "file": "episodes/morning-news-2026-11-24-7faf1ffc.mp3",
-    "title": "Morgonnyheter – tisdag 24 november 2026",
-    "headlines": [
-      "Centerpartiet återupptar samtal med M, KD och L",
-      "Tre tankfartyg i brand efter minor i Hormuzsundet",
-      "Ukraina sänkte ryskt krigsfartyg i Libyen",
-      "Strider hindrar ebolaarbetet i Kongo-Kinshasa",
-      "Jensen Huang återinsatt som Nvidias vd – aktien rusade 31 procent",
-      "CrowdStrike köper Zscaler för 44 miljarder dollar",
-      "Virginia och Oregon stämmer xAI över Grok",
-      "Amazon köper Decarts teknik för 7,5 miljarder dollar",
-      "DeepMinds AI-agenter hittar effektivare kvantalgoritmer"
-    ],
-    "duration": 425,
-    "size": 5097932,
-    "pub": "2026-11-24T07:00:00+01:00",
-    "guid": "morning-news-2026-11-24-7faf1ffc"
   }
 ]
