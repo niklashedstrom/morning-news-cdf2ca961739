@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-15",
+    "file": "episodes/morning-news-2026-12-15-26a3efe4.mp3",
+    "title": "Morgonnyheter – tisdag 15 december 2026",
+    "headlines": [
+      "Putin öppnar för fred på G20 – Europa svarar hårt",
+      "Trump vill sälja olja till Kina, Xi kräver fri handel",
+      "Israel tillsätter granskning av sjunde oktober",
+      "Årets influensavaccin skyddar sämre än väntat",
+      "Talman Andreas Norlén tar ledigt efter hustruns död",
+      "Elpriset fortsatt högst i södra Sverige",
+      "Tung måndag på Wall Street",
+      "Open AI lanserar Skydive som styr din Mac",
+      "Google gör om AI-agenten i Gemini",
+      "iOS 27.3 ute – men Siris AI saknas i EU",
+      "Brittisk myndighet tvingar Meta öppna Whatsapp för AI-rivaler",
+      "Boeing rasar efter nytt motorbakslag för 777X",
+      "Oberoende matematiker bekräftar Anthropics AI-resultat"
+    ],
+    "duration": 456,
+    "size": 5472908,
+    "pub": "2026-12-15T07:00:00+01:00",
+    "guid": "morning-news-2026-12-15-26a3efe4"
+  },
+  {
     "date": "2026-12-14",
     "file": "episodes/morning-news-2026-12-14-2a1aca95.mp3",
     "title": "Morgonnyheter – måndag 14 december 2026",
@@ -290,26 +314,5 @@
     "size": 5753420,
     "pub": "2026-11-26T07:00:00+01:00",
     "guid": "morning-news-2026-11-26-b5a8235f"
-  },
-  {
-    "date": "2026-11-25",
-    "file": "episodes/morning-news-2026-11-25-21ff1131.mp3",
-    "title": "Morgonnyheter – onsdag 25 november 2026",
-    "headlines": [
-      "Kristersson prövas som statsminister på måndag – C splittrat",
-      "USA förbereder nya tullar mot Kina, EU och 14 andra",
-      "USA och Qatar kräver fri passage i Hormuzsundet",
-      "Dataintrång hos CIA och underrättelsedirektoratet",
-      "Läckta data: minst 490 000 ryska soldater döda",
-      "Huawei fällt i amerikansk domstol",
-      "Microsoft utlyser kodröd efter dygnslångt avbrott",
-      "Spotify nere i en timme",
-      "OpenAI betalar lokala hjälpare för att ta AI till småföretag",
-      "Nvidia: Blanche tyst om utredning, Huang till kongressen"
-    ],
-    "duration": 485,
-    "size": 5825420,
-    "pub": "2026-11-25T07:00:00+01:00",
-    "guid": "morning-news-2026-11-25-21ff1131"
   }
 ]

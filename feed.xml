@@ -6,13 +6,49 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:13:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:16:00 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – tisdag 15 december 2026</title>
+      <description>• Putin öppnar för fred på G20 – Europa svarar hårt
+• Trump vill sälja olja till Kina, Xi kräver fri handel
+• Israel tillsätter granskning av sjunde oktober
+• Årets influensavaccin skyddar sämre än väntat
+• Talman Andreas Norlén tar ledigt efter hustruns död
+• Elpriset fortsatt högst i södra Sverige
+• Tung måndag på Wall Street
+• Open AI lanserar Skydive som styr din Mac
+• Google gör om AI-agenten i Gemini
+• iOS 27.3 ute – men Siris AI saknas i EU
+• Brittisk myndighet tvingar Meta öppna Whatsapp för AI-rivaler
+• Boeing rasar efter nytt motorbakslag för 777X
+• Oberoende matematiker bekräftar Anthropics AI-resultat</description>
+      <content:encoded><![CDATA[<ul><li>Putin öppnar för fred på G20 – Europa svarar hårt</li><li>Trump vill sälja olja till Kina, Xi kräver fri handel</li><li>Israel tillsätter granskning av sjunde oktober</li><li>Årets influensavaccin skyddar sämre än väntat</li><li>Talman Andreas Norlén tar ledigt efter hustruns död</li><li>Elpriset fortsatt högst i södra Sverige</li><li>Tung måndag på Wall Street</li><li>Open AI lanserar Skydive som styr din Mac</li><li>Google gör om AI-agenten i Gemini</li><li>iOS 27.3 ute – men Siris AI saknas i EU</li><li>Brittisk myndighet tvingar Meta öppna Whatsapp för AI-rivaler</li><li>Boeing rasar efter nytt motorbakslag för 777X</li><li>Oberoende matematiker bekräftar Anthropics AI-resultat</li></ul>]]></content:encoded>
+      <itunes:summary>• Putin öppnar för fred på G20 – Europa svarar hårt
+• Trump vill sälja olja till Kina, Xi kräver fri handel
+• Israel tillsätter granskning av sjunde oktober
+• Årets influensavaccin skyddar sämre än väntat
+• Talman Andreas Norlén tar ledigt efter hustruns död
+• Elpriset fortsatt högst i södra Sverige
+• Tung måndag på Wall Street
+• Open AI lanserar Skydive som styr din Mac
+• Google gör om AI-agenten i Gemini
+• iOS 27.3 ute – men Siris AI saknas i EU
+• Brittisk myndighet tvingar Meta öppna Whatsapp för AI-rivaler
+• Boeing rasar efter nytt motorbakslag för 777X
+• Oberoende matematiker bekräftar Anthropics AI-resultat</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-15-26a3efe4.mp3" length="5472908" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-15-26a3efe4</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – måndag 14 december 2026</title>
       <description>• G20-toppmötet i Miami inleds – Xi och Trump möts
@@ -438,36 +474,6 @@
       <guid isPermaLink="false">morning-news-2026-11-26-b5a8235f</guid>
       <pubDate>Thu, 26 Nov 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:59</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – onsdag 25 november 2026</title>
-      <description>• Kristersson prövas som statsminister på måndag – C splittrat
-• USA förbereder nya tullar mot Kina, EU och 14 andra
-• USA och Qatar kräver fri passage i Hormuzsundet
-• Dataintrång hos CIA och underrättelsedirektoratet
-• Läckta data: minst 490 000 ryska soldater döda
-• Huawei fällt i amerikansk domstol
-• Microsoft utlyser kodröd efter dygnslångt avbrott
-• Spotify nere i en timme
-• OpenAI betalar lokala hjälpare för att ta AI till småföretag
-• Nvidia: Blanche tyst om utredning, Huang till kongressen</description>
-      <content:encoded><![CDATA[<ul><li>Kristersson prövas som statsminister på måndag – C splittrat</li><li>USA förbereder nya tullar mot Kina, EU och 14 andra</li><li>USA och Qatar kräver fri passage i Hormuzsundet</li><li>Dataintrång hos CIA och underrättelsedirektoratet</li><li>Läckta data: minst 490 000 ryska soldater döda</li><li>Huawei fällt i amerikansk domstol</li><li>Microsoft utlyser kodröd efter dygnslångt avbrott</li><li>Spotify nere i en timme</li><li>OpenAI betalar lokala hjälpare för att ta AI till småföretag</li><li>Nvidia: Blanche tyst om utredning, Huang till kongressen</li></ul>]]></content:encoded>
-      <itunes:summary>• Kristersson prövas som statsminister på måndag – C splittrat
-• USA förbereder nya tullar mot Kina, EU och 14 andra
-• USA och Qatar kräver fri passage i Hormuzsundet
-• Dataintrång hos CIA och underrättelsedirektoratet
-• Läckta data: minst 490 000 ryska soldater döda
-• Huawei fällt i amerikansk domstol
-• Microsoft utlyser kodröd efter dygnslångt avbrott
-• Spotify nere i en timme
-• OpenAI betalar lokala hjälpare för att ta AI till småföretag
-• Nvidia: Blanche tyst om utredning, Huang till kongressen</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-25-21ff1131.mp3" length="5825420" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-25-21ff1131</guid>
-      <pubDate>Wed, 25 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:08:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
