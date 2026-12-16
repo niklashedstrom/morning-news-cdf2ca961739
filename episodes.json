@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-16",
+    "file": "episodes/morning-news-2026-12-16-133cb2da.mp3",
+    "title": "Morgonnyheter – onsdag 16 december 2026",
+    "headlines": [
+      "Robotattack mot Kiev mitt under stort fångutbyte",
+      "Inflationsoro fäller börserna i USA",
+      "Rättegång om terrorplaner mot Malmös synagoga",
+      "Skolattacken i Fagersta utreds som terrorbrott",
+      "Ekot: våg av dataintrång mot svenska organisationer",
+      "Nvidia stoppar AI-chipp till Kina",
+      "Teslas förarassistans närmar sig godkännande i EU",
+      "Google lanserar Lyria 4 och gratis datorstyrning i Gemini",
+      "Apple börjar bygga Mac mini i Texas",
+      "Anthropic har fler AI-agenter än anställda"
+    ],
+    "duration": 512,
+    "size": 6140492,
+    "pub": "2026-12-16T07:00:00+01:00",
+    "guid": "morning-news-2026-12-16-133cb2da"
+  },
+  {
     "date": "2026-12-15",
     "file": "episodes/morning-news-2026-12-15-26a3efe4.mp3",
     "title": "Morgonnyheter – tisdag 15 december 2026",
@@ -293,26 +314,5 @@
     "size": 5747084,
     "pub": "2026-11-27T07:00:00+01:00",
     "guid": "morning-news-2026-11-27-68402145"
-  },
-  {
-    "date": "2026-11-26",
-    "file": "episodes/morning-news-2026-11-26-b5a8235f.mp3",
-    "title": "Morgonnyheter – torsdag 26 november 2026",
-    "headlines": [
-      "USA föreslår nya tullar mot EU, Kina och tolv andra",
-      "Migrationsverket pausar tonårsutvisningarna",
-      "Regeringsfrågan: M:s bud till C får svalt mottagande inför måndagens omröstning",
-      "Domare föreslår att mutåtalet mot Netanyahu läggs ned",
-      "Kim Jong Un vill placera ut fler taktiska kärnvapen",
-      "Minst 31 döda i tankbilsbrand i Kairo",
-      "SpaceX får tillstånd för en miljon datacentersatelliter",
-      "EU föreslår teknikfond på 50 miljarder euro och ny kvantlag",
-      "Tidal förbjuder AI-musik och tar bort 27 miljoner låtar",
-      "OpenAI: GPT-6 kan designa fungerande proteiner"
-    ],
-    "duration": 479,
-    "size": 5753420,
-    "pub": "2026-11-26T07:00:00+01:00",
-    "guid": "morning-news-2026-11-26-b5a8235f"
   }
 ]
