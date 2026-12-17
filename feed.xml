@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:11:54 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – torsdag 17 december 2026</title>
+      <description>• Trump lägger in veto mot lag om Epsteinfilerna
+• Fyra tankfartyg i brand i Hormuzsundet – oljepriset stiger
+• Största fångutbytet mellan Ukraina och Ryssland avslutat
+• Riksbanken lämnar styrräntan oförändrad på 2 procent
+• Bohlin hotar EU i striden om elpriserna
+• S öppnar för att rösta på SD-förslag
+• Sverige köper luftvärn för nio miljarder kronor
+• Anthropic förhandlar om 17 miljarder dollar för Nvidiachipp
+• New York utreder Nvidias styrelse efter Huangaffären
+• Apple drar ner på Vision Pro
+• 200 000 Coopkunder drabbade av dataintrång
+• Klarna betalar 16 miljoner dollar i uppgörelse med FTC</description>
+      <content:encoded><![CDATA[<ul><li>Trump lägger in veto mot lag om Epsteinfilerna</li><li>Fyra tankfartyg i brand i Hormuzsundet – oljepriset stiger</li><li>Största fångutbytet mellan Ukraina och Ryssland avslutat</li><li>Riksbanken lämnar styrräntan oförändrad på 2 procent</li><li>Bohlin hotar EU i striden om elpriserna</li><li>S öppnar för att rösta på SD-förslag</li><li>Sverige köper luftvärn för nio miljarder kronor</li><li>Anthropic förhandlar om 17 miljarder dollar för Nvidiachipp</li><li>New York utreder Nvidias styrelse efter Huangaffären</li><li>Apple drar ner på Vision Pro</li><li>200 000 Coopkunder drabbade av dataintrång</li><li>Klarna betalar 16 miljoner dollar i uppgörelse med FTC</li></ul>]]></content:encoded>
+      <itunes:summary>• Trump lägger in veto mot lag om Epsteinfilerna
+• Fyra tankfartyg i brand i Hormuzsundet – oljepriset stiger
+• Största fångutbytet mellan Ukraina och Ryssland avslutat
+• Riksbanken lämnar styrräntan oförändrad på 2 procent
+• Bohlin hotar EU i striden om elpriserna
+• S öppnar för att rösta på SD-förslag
+• Sverige köper luftvärn för nio miljarder kronor
+• Anthropic förhandlar om 17 miljarder dollar för Nvidiachipp
+• New York utreder Nvidias styrelse efter Huangaffären
+• Apple drar ner på Vision Pro
+• 200 000 Coopkunder drabbade av dataintrång
+• Klarna betalar 16 miljoner dollar i uppgörelse med FTC</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-17-57458379.mp3" length="5617484" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-17-57458379</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – onsdag 16 december 2026</title>
       <description>• Robotattack mot Kiev mitt under stort fångutbyte
@@ -446,34 +480,6 @@
       <guid isPermaLink="false">morning-news-2026-11-30-ec46470c</guid>
       <pubDate>Mon, 30 Nov 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:53</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – fredag 27 november 2026</title>
-      <description>• Centerledningen säger ja till Kristersson – riksdagen röstar på måndag
-• Elpriset rusar efter kärnkraftsproblem och svaga vindar
-• EU-toppmöte utan budgetuppgörelse och utan Ukrainalån
-• Trump uppmanar Putin att dra tillbaka aggressionen i Europa
-• Två italienare dödade i drönarattack mot Kuwait
-• SpaceX får tillstånd för en miljon AI-satelliter
-• Nvidia stoppar serverleveranser till fyra länder i Sydostasien
-• iPhone toppar trots svag Singles' Day i Kina
-• Black Friday drar igång</description>
-      <content:encoded><![CDATA[<ul><li>Centerledningen säger ja till Kristersson – riksdagen röstar på måndag</li><li>Elpriset rusar efter kärnkraftsproblem och svaga vindar</li><li>EU-toppmöte utan budgetuppgörelse och utan Ukrainalån</li><li>Trump uppmanar Putin att dra tillbaka aggressionen i Europa</li><li>Två italienare dödade i drönarattack mot Kuwait</li><li>SpaceX får tillstånd för en miljon AI-satelliter</li><li>Nvidia stoppar serverleveranser till fyra länder i Sydostasien</li><li>iPhone toppar trots svag Singles' Day i Kina</li><li>Black Friday drar igång</li></ul>]]></content:encoded>
-      <itunes:summary>• Centerledningen säger ja till Kristersson – riksdagen röstar på måndag
-• Elpriset rusar efter kärnkraftsproblem och svaga vindar
-• EU-toppmöte utan budgetuppgörelse och utan Ukrainalån
-• Trump uppmanar Putin att dra tillbaka aggressionen i Europa
-• Två italienare dödade i drönarattack mot Kuwait
-• SpaceX får tillstånd för en miljon AI-satelliter
-• Nvidia stoppar serverleveranser till fyra länder i Sydostasien
-• iPhone toppar trots svag Singles' Day i Kina
-• Black Friday drar igång</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-27-68402145.mp3" length="5747084" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-27-68402145</guid>
-      <pubDate>Fri, 27 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
