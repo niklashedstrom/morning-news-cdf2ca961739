@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:11:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:59:38 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – fredag 18 december 2026</title>
+      <description>• Kongressen kör över Trumps veto om Epsteinfilerna
+• Fler tankfartyg träffas av minor i Hormuzsundet
+• Fyra FN-soldater dödade av israelisk beskjutning i Golan
+• Svenskt luftvärn i Polen höjer beredskapen – Kristersson på besök
+• Nya ryska anfall i Ukraina – stor fångutväxling genomförd
+• 33 energibolag kräver åtgärder mot elpriserna i södra Sverige
+• Sara Duterte fälld i riksrätt och stängs av från politiken
+• Micron slår rekord – men aktien faller
+• Fyra amerikanska delstater stämmer AI-jättarna
+• TSMC bygger chipfabrik för 22,6 miljarder dollar i Texas
+• Google lanserar cybersäkerhetsmodellen Gemini Titanium
+• Dataintrång hos Natural Cycles</description>
+      <content:encoded><![CDATA[<ul><li>Kongressen kör över Trumps veto om Epsteinfilerna</li><li>Fler tankfartyg träffas av minor i Hormuzsundet</li><li>Fyra FN-soldater dödade av israelisk beskjutning i Golan</li><li>Svenskt luftvärn i Polen höjer beredskapen – Kristersson på besök</li><li>Nya ryska anfall i Ukraina – stor fångutväxling genomförd</li><li>33 energibolag kräver åtgärder mot elpriserna i södra Sverige</li><li>Sara Duterte fälld i riksrätt och stängs av från politiken</li><li>Micron slår rekord – men aktien faller</li><li>Fyra amerikanska delstater stämmer AI-jättarna</li><li>TSMC bygger chipfabrik för 22,6 miljarder dollar i Texas</li><li>Google lanserar cybersäkerhetsmodellen Gemini Titanium</li><li>Dataintrång hos Natural Cycles</li></ul>]]></content:encoded>
+      <itunes:summary>• Kongressen kör över Trumps veto om Epsteinfilerna
+• Fler tankfartyg träffas av minor i Hormuzsundet
+• Fyra FN-soldater dödade av israelisk beskjutning i Golan
+• Svenskt luftvärn i Polen höjer beredskapen – Kristersson på besök
+• Nya ryska anfall i Ukraina – stor fångutväxling genomförd
+• 33 energibolag kräver åtgärder mot elpriserna i södra Sverige
+• Sara Duterte fälld i riksrätt och stängs av från politiken
+• Micron slår rekord – men aktien faller
+• Fyra amerikanska delstater stämmer AI-jättarna
+• TSMC bygger chipfabrik för 22,6 miljarder dollar i Texas
+• Google lanserar cybersäkerhetsmodellen Gemini Titanium
+• Dataintrång hos Natural Cycles</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-18-cab129e5.mp3" length="5473772" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-18-cab129e5</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – torsdag 17 december 2026</title>
       <description>• Trump lägger in veto mot lag om Epsteinfilerna
@@ -444,42 +478,6 @@
       <guid isPermaLink="false">morning-news-2026-12-01-646f2c7f</guid>
       <pubDate>Tue, 01 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:58</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – måndag 30 november 2026</title>
-      <description>• Riksdagen röstar om Kristersson som statsminister i dag
-• Centerpartiet säger ja efter splittrat beslut
-• Högern vinner valet i Spanien, Sánchez erkänner sig besegrad
-• Nya minattacker mot tankfartyg i Hormuzsundet
-• Dödliga ryska luftangrepp mot Ukraina
-• Kim Jong Un gör statsbesök i Kina
-• Jordbävning utlöser tsunamivarning i Alaska
-• Musikhjälpen startar i Linköping
-• Nvidias Jensen Huang förhörs av kongressen
-• OpenAI stämmer Apple tillbaka
-• SpaceX förnekar att Iran använt Starlink mot USA
-• DeepMind: AI hjälper till att förbättra Gemini
-• Rekord för Black Friday på nätet</description>
-      <content:encoded><![CDATA[<ul><li>Riksdagen röstar om Kristersson som statsminister i dag</li><li>Centerpartiet säger ja efter splittrat beslut</li><li>Högern vinner valet i Spanien, Sánchez erkänner sig besegrad</li><li>Nya minattacker mot tankfartyg i Hormuzsundet</li><li>Dödliga ryska luftangrepp mot Ukraina</li><li>Kim Jong Un gör statsbesök i Kina</li><li>Jordbävning utlöser tsunamivarning i Alaska</li><li>Musikhjälpen startar i Linköping</li><li>Nvidias Jensen Huang förhörs av kongressen</li><li>OpenAI stämmer Apple tillbaka</li><li>SpaceX förnekar att Iran använt Starlink mot USA</li><li>DeepMind: AI hjälper till att förbättra Gemini</li><li>Rekord för Black Friday på nätet</li></ul>]]></content:encoded>
-      <itunes:summary>• Riksdagen röstar om Kristersson som statsminister i dag
-• Centerpartiet säger ja efter splittrat beslut
-• Högern vinner valet i Spanien, Sánchez erkänner sig besegrad
-• Nya minattacker mot tankfartyg i Hormuzsundet
-• Dödliga ryska luftangrepp mot Ukraina
-• Kim Jong Un gör statsbesök i Kina
-• Jordbävning utlöser tsunamivarning i Alaska
-• Musikhjälpen startar i Linköping
-• Nvidias Jensen Huang förhörs av kongressen
-• OpenAI stämmer Apple tillbaka
-• SpaceX förnekar att Iran använt Starlink mot USA
-• DeepMind: AI hjälper till att förbättra Gemini
-• Rekord för Black Friday på nätet</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-11-30-ec46470c.mp3" length="5679116" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-11-30-ec46470c</guid>
-      <pubDate>Mon, 30 Nov 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:53</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
