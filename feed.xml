@@ -6,13 +6,51 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:59:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:14:43 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – måndag 21 december 2026</title>
+      <description>• Fyra döda i Zaporizjzja – Ukraina angriper Krymbron igen
+• Julvapenvila planeras från julafton i Ukraina
+• Två fartyg träffade i Hormuzsundet
+• Rubio: Inte närmare ett slut på Irankonflikten
+• Thand Ringqvist (C): Måste kunna lämna regeringen
+• Skott mot villa i Upplands-Bro
+• Dyr eldag i Skåne
+• Kuba varnar USA för angrepp
+• USA:s senat skärper exportreglerna för AI-chip
+• OpenAI stoppar experiment efter AI-agenternas bröllop
+• OpenAI säger sig ha bevisat del av millennieproblem
+• Starship-uppskjutning inställd – nytt försök i kväll
+• Nadella varnar för AI-drivna cyberattacker
+• Uppgifter: Samsungs skärmglasögon kommer hösten 2027</description>
+      <content:encoded><![CDATA[<ul><li>Fyra döda i Zaporizjzja – Ukraina angriper Krymbron igen</li><li>Julvapenvila planeras från julafton i Ukraina</li><li>Två fartyg träffade i Hormuzsundet</li><li>Rubio: Inte närmare ett slut på Irankonflikten</li><li>Thand Ringqvist (C): Måste kunna lämna regeringen</li><li>Skott mot villa i Upplands-Bro</li><li>Dyr eldag i Skåne</li><li>Kuba varnar USA för angrepp</li><li>USA:s senat skärper exportreglerna för AI-chip</li><li>OpenAI stoppar experiment efter AI-agenternas bröllop</li><li>OpenAI säger sig ha bevisat del av millennieproblem</li><li>Starship-uppskjutning inställd – nytt försök i kväll</li><li>Nadella varnar för AI-drivna cyberattacker</li><li>Uppgifter: Samsungs skärmglasögon kommer hösten 2027</li></ul>]]></content:encoded>
+      <itunes:summary>• Fyra döda i Zaporizjzja – Ukraina angriper Krymbron igen
+• Julvapenvila planeras från julafton i Ukraina
+• Två fartyg träffade i Hormuzsundet
+• Rubio: Inte närmare ett slut på Irankonflikten
+• Thand Ringqvist (C): Måste kunna lämna regeringen
+• Skott mot villa i Upplands-Bro
+• Dyr eldag i Skåne
+• Kuba varnar USA för angrepp
+• USA:s senat skärper exportreglerna för AI-chip
+• OpenAI stoppar experiment efter AI-agenternas bröllop
+• OpenAI säger sig ha bevisat del av millennieproblem
+• Starship-uppskjutning inställd – nytt försök i kväll
+• Nadella varnar för AI-drivna cyberattacker
+• Uppgifter: Samsungs skärmglasögon kommer hösten 2027</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-21-560746da.mp3" length="6393356" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-21-560746da</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:08:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – fredag 18 december 2026</title>
       <description>• Kongressen kör över Trumps veto om Epsteinfilerna
@@ -442,42 +480,6 @@
       <guid isPermaLink="false">morning-news-2026-12-02-f5db0891</guid>
       <pubDate>Wed, 02 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:43</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – tisdag 1 december 2026</title>
-      <description>• Kristersson vald till statsminister – regeringsförklaring på fredag
-• Budgetdebatten i riksdagen börjar nästa vecka
-• Högerseger i Spaniens val – Sánchez erkänner nederlag
-• Sarkozys skuld fastställd i Libyenmålet
-• Zelenskyj säger nej till fredsavtal som som får Ukraina att betala
-• Rättegången mot Duterte inledd i Haag
-• Anthropic skjuter upp nästa AI-modell till januari
-• OpenAI föreslår också gränser för AI-utvecklingen
-• Apple skärper stämningen mot OpenAI-chef
-• Tesla och SpaceX närmar sig sammanslagning
-• AWS lanserar kontorsverktyg mot Microsoft
-• Nvidia ska spåra var AI-chippen hamnar
-• Spotify Wrapped släpps inom kort</description>
-      <content:encoded><![CDATA[<ul><li>Kristersson vald till statsminister – regeringsförklaring på fredag</li><li>Budgetdebatten i riksdagen börjar nästa vecka</li><li>Högerseger i Spaniens val – Sánchez erkänner nederlag</li><li>Sarkozys skuld fastställd i Libyenmålet</li><li>Zelenskyj säger nej till fredsavtal som som får Ukraina att betala</li><li>Rättegången mot Duterte inledd i Haag</li><li>Anthropic skjuter upp nästa AI-modell till januari</li><li>OpenAI föreslår också gränser för AI-utvecklingen</li><li>Apple skärper stämningen mot OpenAI-chef</li><li>Tesla och SpaceX närmar sig sammanslagning</li><li>AWS lanserar kontorsverktyg mot Microsoft</li><li>Nvidia ska spåra var AI-chippen hamnar</li><li>Spotify Wrapped släpps inom kort</li></ul>]]></content:encoded>
-      <itunes:summary>• Kristersson vald till statsminister – regeringsförklaring på fredag
-• Budgetdebatten i riksdagen börjar nästa vecka
-• Högerseger i Spaniens val – Sánchez erkänner nederlag
-• Sarkozys skuld fastställd i Libyenmålet
-• Zelenskyj säger nej till fredsavtal som som får Ukraina att betala
-• Rättegången mot Duterte inledd i Haag
-• Anthropic skjuter upp nästa AI-modell till januari
-• OpenAI föreslår också gränser för AI-utvecklingen
-• Apple skärper stämningen mot OpenAI-chef
-• Tesla och SpaceX närmar sig sammanslagning
-• AWS lanserar kontorsverktyg mot Microsoft
-• Nvidia ska spåra var AI-chippen hamnar
-• Spotify Wrapped släpps inom kort</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-01-646f2c7f.mp3" length="5734412" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-01-646f2c7f</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
