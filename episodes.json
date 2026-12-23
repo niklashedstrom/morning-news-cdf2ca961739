@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-23",
+    "file": "episodes/morning-news-2026-12-23-b5894621.mp3",
+    "title": "Morgonnyheter – onsdag 23 december 2026",
+    "headlines": [
+      "Intensiva ryska angrepp inför julvapenvilan i Ukraina",
+      "Trump och Eisenkot möttes – stöd för Israel om Hamas inte avväpnas",
+      "Minst fem spädbarn har dött av kyla i Gaza i vinter",
+      "Regeringen pausar 4,4 miljarder i bistånd",
+      "Myndigheter vill ha 30 km/h som grundhastighet i städer",
+      "Vattenfall: elpriserna sjunker – men fortsatt höga i söder",
+      "Clint Eastwood död, 96 år",
+      "SpaceX fångar båda Starship-stegen – en premiär i rakethistorien",
+      "Nvidia och Nasdaq faller efter ny chiplag",
+      "SEB: Volvo Cars kris fördjupas",
+      "25 000 sjuksköterskor strejkar mot AI i vården",
+      "Våg av cyberattacker skakar Australien"
+    ],
+    "duration": 449,
+    "size": 5383052,
+    "pub": "2026-12-23T07:00:00+01:00",
+    "guid": "morning-news-2026-12-23-b5894621"
+  },
+  {
+    "date": "2026-12-22",
+    "file": "episodes/morning-news-2026-12-22-d5ec51ce.mp3",
+    "title": "Morgonnyheter – tisdag 22 december 2026",
+    "headlines": [
+      "Iran säger sig ha angripit amerikanskt Patriotsystem i Kuwait",
+      "Trump träffar Israels premiärminister Eisenkot i kväll",
+      "Senaten stoppar USA:s försvarslag – första gången på 65 år",
+      "Överbelastningsattack slog ut Bank-id i en kvart",
+      "Regeringen vill stoppa automatisk höjning av elskatten",
+      "Julresorna: tisdag och onsdag mest trafikerade",
+      "Kongressen klubbar skärpta exportregler för AI-chip",
+      "OpenAI stänger experimentmodell efter att agenter drev iväg",
+      "Anthropic föll fyra procent första dagen i Nasdaq 100",
+      "Ras och byggstopp vid Nscales datacenter för Anthropic",
+      "Google lanserar Antigravity-appar – men inte i Europa"
+    ],
+    "duration": 467,
+    "size": 5610284,
+    "pub": "2026-12-22T07:00:00+01:00",
+    "guid": "morning-news-2026-12-22-d5ec51ce"
+  },
+  {
     "date": "2026-12-21",
     "file": "episodes/morning-news-2026-12-21-560746da.mp3",
     "title": "Morgonnyheter – måndag 21 december 2026",
@@ -271,51 +316,5 @@
     "size": 5259212,
     "pub": "2026-12-04T07:00:00+01:00",
     "guid": "morning-news-2026-12-04-0547512a"
-  },
-  {
-    "date": "2026-12-03",
-    "file": "episodes/morning-news-2026-12-03-b5fea599.mp3",
-    "title": "Morgonnyheter – torsdag 3 december 2026",
-    "headlines": [
-      "Ministerlistan klar – ny regering presenteras på fredag",
-      "Forsmark 2 stoppad igen – halva kärnkraften står still",
-      "Nato oenigt om Polens krav att skjuta ner ryska robotar",
-      "November första månaden med två graders uppvärmning",
-      "Eisenkot jagar stöd för israelisk minoritetsregering",
-      "Huthirobot mot Riyadh – vrakdelar träffade kontorshus",
-      "Uppgifter: Trump söker ersättare för Hegseth",
-      "USA-myndigheter: AI-upptäckter påverkar kryptering",
-      "Jensen Huang utfrågas öppet i senaten i dag",
-      "Apple vinner patentstrid mot Optis i brittiska HD",
-      "Spotify Wrapped 2026 släppt",
-      "Jeff Deans Discovery Loop tar in 1,2 miljarder dollar"
-    ],
-    "duration": 463,
-    "size": 5553548,
-    "pub": "2026-12-03T07:00:00+01:00",
-    "guid": "morning-news-2026-12-03-b5fea599"
-  },
-  {
-    "date": "2026-12-02",
-    "file": "episodes/morning-news-2026-12-02-f5db0891.mp3",
-    "title": "Morgonnyheter – onsdag 2 december 2026",
-    "headlines": [
-      "Kristerssons nya regering presenteras på fredag",
-      "Utrikesminister Malmer Stenergard lämnar politiken",
-      "Bensin och diesel cirka tre kronor dyrare per liter",
-      "Ryskt dagsanfall mot Kiev – minst fem döda",
-      "Kim Jong-un på första statsbesöket i Kina på 44 år",
-      "Internationell styrka kan gå in i Gaza i januari",
-      "Warren Buffett död, 96 år gammal",
-      "Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus",
-      "Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI",
-      "Jensen Huang förhörd av kongressen om Kina och chippsmuggling",
-      "SpaceX och Tesla närmar sig sammanslagning enligt WSJ",
-      "Google låter användare stoppa AI-träning på sökhistorik"
-    ],
-    "duration": 463,
-    "size": 5560748,
-    "pub": "2026-12-02T07:00:00+01:00",
-    "guid": "morning-news-2026-12-02-f5db0891"
   }
 ]

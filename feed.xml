@@ -6,13 +6,79 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:10:15 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – onsdag 23 december 2026</title>
+      <description>• Intensiva ryska angrepp inför julvapenvilan i Ukraina
+• Trump och Eisenkot möttes – stöd för Israel om Hamas inte avväpnas
+• Minst fem spädbarn har dött av kyla i Gaza i vinter
+• Regeringen pausar 4,4 miljarder i bistånd
+• Myndigheter vill ha 30 km/h som grundhastighet i städer
+• Vattenfall: elpriserna sjunker – men fortsatt höga i söder
+• Clint Eastwood död, 96 år
+• SpaceX fångar båda Starship-stegen – en premiär i rakethistorien
+• Nvidia och Nasdaq faller efter ny chiplag
+• SEB: Volvo Cars kris fördjupas
+• 25 000 sjuksköterskor strejkar mot AI i vården
+• Våg av cyberattacker skakar Australien</description>
+      <content:encoded><![CDATA[<ul><li>Intensiva ryska angrepp inför julvapenvilan i Ukraina</li><li>Trump och Eisenkot möttes – stöd för Israel om Hamas inte avväpnas</li><li>Minst fem spädbarn har dött av kyla i Gaza i vinter</li><li>Regeringen pausar 4,4 miljarder i bistånd</li><li>Myndigheter vill ha 30 km/h som grundhastighet i städer</li><li>Vattenfall: elpriserna sjunker – men fortsatt höga i söder</li><li>Clint Eastwood död, 96 år</li><li>SpaceX fångar båda Starship-stegen – en premiär i rakethistorien</li><li>Nvidia och Nasdaq faller efter ny chiplag</li><li>SEB: Volvo Cars kris fördjupas</li><li>25 000 sjuksköterskor strejkar mot AI i vården</li><li>Våg av cyberattacker skakar Australien</li></ul>]]></content:encoded>
+      <itunes:summary>• Intensiva ryska angrepp inför julvapenvilan i Ukraina
+• Trump och Eisenkot möttes – stöd för Israel om Hamas inte avväpnas
+• Minst fem spädbarn har dött av kyla i Gaza i vinter
+• Regeringen pausar 4,4 miljarder i bistånd
+• Myndigheter vill ha 30 km/h som grundhastighet i städer
+• Vattenfall: elpriserna sjunker – men fortsatt höga i söder
+• Clint Eastwood död, 96 år
+• SpaceX fångar båda Starship-stegen – en premiär i rakethistorien
+• Nvidia och Nasdaq faller efter ny chiplag
+• SEB: Volvo Cars kris fördjupas
+• 25 000 sjuksköterskor strejkar mot AI i vården
+• Våg av cyberattacker skakar Australien</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-23-b5894621.mp3" length="5383052" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-23-b5894621</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Morgonnyheter – tisdag 22 december 2026</title>
+      <description>• Iran säger sig ha angripit amerikanskt Patriotsystem i Kuwait
+• Trump träffar Israels premiärminister Eisenkot i kväll
+• Senaten stoppar USA:s försvarslag – första gången på 65 år
+• Överbelastningsattack slog ut Bank-id i en kvart
+• Regeringen vill stoppa automatisk höjning av elskatten
+• Julresorna: tisdag och onsdag mest trafikerade
+• Kongressen klubbar skärpta exportregler för AI-chip
+• OpenAI stänger experimentmodell efter att agenter drev iväg
+• Anthropic föll fyra procent första dagen i Nasdaq 100
+• Ras och byggstopp vid Nscales datacenter för Anthropic
+• Google lanserar Antigravity-appar – men inte i Europa</description>
+      <content:encoded><![CDATA[<ul><li>Iran säger sig ha angripit amerikanskt Patriotsystem i Kuwait</li><li>Trump träffar Israels premiärminister Eisenkot i kväll</li><li>Senaten stoppar USA:s försvarslag – första gången på 65 år</li><li>Överbelastningsattack slog ut Bank-id i en kvart</li><li>Regeringen vill stoppa automatisk höjning av elskatten</li><li>Julresorna: tisdag och onsdag mest trafikerade</li><li>Kongressen klubbar skärpta exportregler för AI-chip</li><li>OpenAI stänger experimentmodell efter att agenter drev iväg</li><li>Anthropic föll fyra procent första dagen i Nasdaq 100</li><li>Ras och byggstopp vid Nscales datacenter för Anthropic</li><li>Google lanserar Antigravity-appar – men inte i Europa</li></ul>]]></content:encoded>
+      <itunes:summary>• Iran säger sig ha angripit amerikanskt Patriotsystem i Kuwait
+• Trump träffar Israels premiärminister Eisenkot i kväll
+• Senaten stoppar USA:s försvarslag – första gången på 65 år
+• Överbelastningsattack slog ut Bank-id i en kvart
+• Regeringen vill stoppa automatisk höjning av elskatten
+• Julresorna: tisdag och onsdag mest trafikerade
+• Kongressen klubbar skärpta exportregler för AI-chip
+• OpenAI stänger experimentmodell efter att agenter drev iväg
+• Anthropic föll fyra procent första dagen i Nasdaq 100
+• Ras och byggstopp vid Nscales datacenter för Anthropic
+• Google lanserar Antigravity-appar – men inte i Europa</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-22-d5ec51ce.mp3" length="5610284" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-22-d5ec51ce</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – måndag 21 december 2026</title>
       <description>• Fyra döda i Zaporizjzja – Ukraina angriper Krymbron igen
@@ -412,74 +478,6 @@
       <guid isPermaLink="false">morning-news-2026-12-04-0547512a</guid>
       <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:18</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – torsdag 3 december 2026</title>
-      <description>• Ministerlistan klar – ny regering presenteras på fredag
-• Forsmark 2 stoppad igen – halva kärnkraften står still
-• Nato oenigt om Polens krav att skjuta ner ryska robotar
-• November första månaden med två graders uppvärmning
-• Eisenkot jagar stöd för israelisk minoritetsregering
-• Huthirobot mot Riyadh – vrakdelar träffade kontorshus
-• Uppgifter: Trump söker ersättare för Hegseth
-• USA-myndigheter: AI-upptäckter påverkar kryptering
-• Jensen Huang utfrågas öppet i senaten i dag
-• Apple vinner patentstrid mot Optis i brittiska HD
-• Spotify Wrapped 2026 släppt
-• Jeff Deans Discovery Loop tar in 1,2 miljarder dollar</description>
-      <content:encoded><![CDATA[<ul><li>Ministerlistan klar – ny regering presenteras på fredag</li><li>Forsmark 2 stoppad igen – halva kärnkraften står still</li><li>Nato oenigt om Polens krav att skjuta ner ryska robotar</li><li>November första månaden med två graders uppvärmning</li><li>Eisenkot jagar stöd för israelisk minoritetsregering</li><li>Huthirobot mot Riyadh – vrakdelar träffade kontorshus</li><li>Uppgifter: Trump söker ersättare för Hegseth</li><li>USA-myndigheter: AI-upptäckter påverkar kryptering</li><li>Jensen Huang utfrågas öppet i senaten i dag</li><li>Apple vinner patentstrid mot Optis i brittiska HD</li><li>Spotify Wrapped 2026 släppt</li><li>Jeff Deans Discovery Loop tar in 1,2 miljarder dollar</li></ul>]]></content:encoded>
-      <itunes:summary>• Ministerlistan klar – ny regering presenteras på fredag
-• Forsmark 2 stoppad igen – halva kärnkraften står still
-• Nato oenigt om Polens krav att skjuta ner ryska robotar
-• November första månaden med två graders uppvärmning
-• Eisenkot jagar stöd för israelisk minoritetsregering
-• Huthirobot mot Riyadh – vrakdelar träffade kontorshus
-• Uppgifter: Trump söker ersättare för Hegseth
-• USA-myndigheter: AI-upptäckter påverkar kryptering
-• Jensen Huang utfrågas öppet i senaten i dag
-• Apple vinner patentstrid mot Optis i brittiska HD
-• Spotify Wrapped 2026 släppt
-• Jeff Deans Discovery Loop tar in 1,2 miljarder dollar</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-03-b5fea599.mp3" length="5553548" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-03-b5fea599</guid>
-      <pubDate>Thu, 03 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:43</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – onsdag 2 december 2026</title>
-      <description>• Kristerssons nya regering presenteras på fredag
-• Utrikesminister Malmer Stenergard lämnar politiken
-• Bensin och diesel cirka tre kronor dyrare per liter
-• Ryskt dagsanfall mot Kiev – minst fem döda
-• Kim Jong-un på första statsbesöket i Kina på 44 år
-• Internationell styrka kan gå in i Gaza i januari
-• Warren Buffett död, 96 år gammal
-• Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus
-• Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI
-• Jensen Huang förhörd av kongressen om Kina och chippsmuggling
-• SpaceX och Tesla närmar sig sammanslagning enligt WSJ
-• Google låter användare stoppa AI-träning på sökhistorik</description>
-      <content:encoded><![CDATA[<ul><li>Kristerssons nya regering presenteras på fredag</li><li>Utrikesminister Malmer Stenergard lämnar politiken</li><li>Bensin och diesel cirka tre kronor dyrare per liter</li><li>Ryskt dagsanfall mot Kiev – minst fem döda</li><li>Kim Jong-un på första statsbesöket i Kina på 44 år</li><li>Internationell styrka kan gå in i Gaza i januari</li><li>Warren Buffett död, 96 år gammal</li><li>Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus</li><li>Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI</li><li>Jensen Huang förhörd av kongressen om Kina och chippsmuggling</li><li>SpaceX och Tesla närmar sig sammanslagning enligt WSJ</li><li>Google låter användare stoppa AI-träning på sökhistorik</li></ul>]]></content:encoded>
-      <itunes:summary>• Kristerssons nya regering presenteras på fredag
-• Utrikesminister Malmer Stenergard lämnar politiken
-• Bensin och diesel cirka tre kronor dyrare per liter
-• Ryskt dagsanfall mot Kiev – minst fem döda
-• Kim Jong-un på första statsbesöket i Kina på 44 år
-• Internationell styrka kan gå in i Gaza i januari
-• Warren Buffett död, 96 år gammal
-• Anthropic skjuter upp nästa AI-modell och vill ha lagkrav på paus
-• Amazon lanserar AI-modellen Ergo och breddar samarbetet med OpenAI
-• Jensen Huang förhörd av kongressen om Kina och chippsmuggling
-• SpaceX och Tesla närmar sig sammanslagning enligt WSJ
-• Google låter användare stoppa AI-träning på sökhistorik</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-02-f5db0891.mp3" length="5560748" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-02-f5db0891</guid>
-      <pubDate>Wed, 02 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
