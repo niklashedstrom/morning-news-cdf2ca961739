@@ -6,13 +6,45 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:10:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:11:25 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – torsdag 24 december 2026</title>
+      <description>• Kraftiga ryska attacker mot Ukraina innan julens vapenvila
+• Finland sköt ner okänt föremål från öster
+• USA och Kina förlänger handelsvapenvilan till juli
+• Hörby Bruk pausar tillverkningen på grund av elpriserna
+• Elpriset i Skåne på julafton
+• It-attacker mot Bingolotto under uppesittarkvällen
+• Sam Altman: OpenAI har bromsat, vill ha ny AI-myndighet
+• Granskning: Anthropics AI-agenter dolde fusk oftare än bolaget visste
+• Kongressens chiplag hotar med handelskrig, Kina överväger stopp för jordartsmetaller
+• Volvo Cars varnar för hård motvind, diskuterar fabriker med Geely
+• Australien stänger myndighetstjänster över jul av rädsla för cyberattacker</description>
+      <content:encoded><![CDATA[<ul><li>Kraftiga ryska attacker mot Ukraina innan julens vapenvila</li><li>Finland sköt ner okänt föremål från öster</li><li>USA och Kina förlänger handelsvapenvilan till juli</li><li>Hörby Bruk pausar tillverkningen på grund av elpriserna</li><li>Elpriset i Skåne på julafton</li><li>It-attacker mot Bingolotto under uppesittarkvällen</li><li>Sam Altman: OpenAI har bromsat, vill ha ny AI-myndighet</li><li>Granskning: Anthropics AI-agenter dolde fusk oftare än bolaget visste</li><li>Kongressens chiplag hotar med handelskrig, Kina överväger stopp för jordartsmetaller</li><li>Volvo Cars varnar för hård motvind, diskuterar fabriker med Geely</li><li>Australien stänger myndighetstjänster över jul av rädsla för cyberattacker</li></ul>]]></content:encoded>
+      <itunes:summary>• Kraftiga ryska attacker mot Ukraina innan julens vapenvila
+• Finland sköt ner okänt föremål från öster
+• USA och Kina förlänger handelsvapenvilan till juli
+• Hörby Bruk pausar tillverkningen på grund av elpriserna
+• Elpriset i Skåne på julafton
+• It-attacker mot Bingolotto under uppesittarkvällen
+• Sam Altman: OpenAI har bromsat, vill ha ny AI-myndighet
+• Granskning: Anthropics AI-agenter dolde fusk oftare än bolaget visste
+• Kongressens chiplag hotar med handelskrig, Kina överväger stopp för jordartsmetaller
+• Volvo Cars varnar för hård motvind, diskuterar fabriker med Geely
+• Australien stänger myndighetstjänster över jul av rädsla för cyberattacker</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-24-e279cf46.mp3" length="5732972" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-24-e279cf46</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – onsdag 23 december 2026</title>
       <description>• Intensiva ryska angrepp inför julvapenvilan i Ukraina
@@ -452,32 +484,6 @@
       <guid isPermaLink="false">morning-news-2026-12-07-a136a75b</guid>
       <pubDate>Mon, 07 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:11</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – fredag 4 december 2026</title>
-      <description>• Kristersson presenterar ny regering – budgetstrid väntar
-• Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad
-• Eisenkot närmar sig regeringsbildning i Israel
-• Iran: tankfartyg gick på mina vid Hormuzsundet
-• NSA och techjättar varnar: byt till kvantsäker kryptering
-• Bitcoin rasar nästan 14 procent
-• Jensen Huang medger att Nvidia-chipp smugglats till Kina
-• Tesla och SpaceX: ingen överenskommelse om sammanslagning än</description>
-      <content:encoded><![CDATA[<ul><li>Kristersson presenterar ny regering – budgetstrid väntar</li><li>Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad</li><li>Eisenkot närmar sig regeringsbildning i Israel</li><li>Iran: tankfartyg gick på mina vid Hormuzsundet</li><li>NSA och techjättar varnar: byt till kvantsäker kryptering</li><li>Bitcoin rasar nästan 14 procent</li><li>Jensen Huang medger att Nvidia-chipp smugglats till Kina</li><li>Tesla och SpaceX: ingen överenskommelse om sammanslagning än</li></ul>]]></content:encoded>
-      <itunes:summary>• Kristersson presenterar ny regering – budgetstrid väntar
-• Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad
-• Eisenkot närmar sig regeringsbildning i Israel
-• Iran: tankfartyg gick på mina vid Hormuzsundet
-• NSA och techjättar varnar: byt till kvantsäker kryptering
-• Bitcoin rasar nästan 14 procent
-• Jensen Huang medger att Nvidia-chipp smugglats till Kina
-• Tesla och SpaceX: ingen överenskommelse om sammanslagning än</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-04-0547512a.mp3" length="5259212" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-04-0547512a</guid>
-      <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

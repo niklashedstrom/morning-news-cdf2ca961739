@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-24",
+    "file": "episodes/morning-news-2026-12-24-e279cf46.mp3",
+    "title": "Morgonnyheter – torsdag 24 december 2026",
+    "headlines": [
+      "Kraftiga ryska attacker mot Ukraina innan julens vapenvila",
+      "Finland sköt ner okänt föremål från öster",
+      "USA och Kina förlänger handelsvapenvilan till juli",
+      "Hörby Bruk pausar tillverkningen på grund av elpriserna",
+      "Elpriset i Skåne på julafton",
+      "It-attacker mot Bingolotto under uppesittarkvällen",
+      "Sam Altman: OpenAI har bromsat, vill ha ny AI-myndighet",
+      "Granskning: Anthropics AI-agenter dolde fusk oftare än bolaget visste",
+      "Kongressens chiplag hotar med handelskrig, Kina överväger stopp för jordartsmetaller",
+      "Volvo Cars varnar för hård motvind, diskuterar fabriker med Geely",
+      "Australien stänger myndighetstjänster över jul av rädsla för cyberattacker"
+    ],
+    "duration": 478,
+    "size": 5732972,
+    "pub": "2026-12-24T07:00:00+01:00",
+    "guid": "morning-news-2026-12-24-e279cf46"
+  },
+  {
     "date": "2026-12-23",
     "file": "episodes/morning-news-2026-12-23-b5894621.mp3",
     "title": "Morgonnyheter – onsdag 23 december 2026",
@@ -297,24 +319,5 @@
     "size": 5178284,
     "pub": "2026-12-07T07:00:00+01:00",
     "guid": "morning-news-2026-12-07-a136a75b"
-  },
-  {
-    "date": "2026-12-04",
-    "file": "episodes/morning-news-2026-12-04-0547512a.mp3",
-    "title": "Morgonnyheter – fredag 4 december 2026",
-    "headlines": [
-      "Kristersson presenterar ny regering – budgetstrid väntar",
-      "Ryska anfall dödar minst 25 i Ukraina, tyska ambassaden skadad",
-      "Eisenkot närmar sig regeringsbildning i Israel",
-      "Iran: tankfartyg gick på mina vid Hormuzsundet",
-      "NSA och techjättar varnar: byt till kvantsäker kryptering",
-      "Bitcoin rasar nästan 14 procent",
-      "Jensen Huang medger att Nvidia-chipp smugglats till Kina",
-      "Tesla och SpaceX: ingen överenskommelse om sammanslagning än"
-    ],
-    "duration": 438,
-    "size": 5259212,
-    "pub": "2026-12-04T07:00:00+01:00",
-    "guid": "morning-news-2026-12-04-0547512a"
   }
 ]
