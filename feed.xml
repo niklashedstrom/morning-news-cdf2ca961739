@@ -6,13 +6,43 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:11:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:03:27 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – fredag 25 december 2026</title>
+      <description>• Julvapenvila i Ukraina – båda sidor anklagar varandra för brott
+• Minst 27 döda i självmordsdåd på begravning i Pakistan
+• Trump: besked om militära åtgärder mot Kuba inom veckor
+• Oväder slår mot julresandet i USA
+• Regeringen fryser 4,4 miljarder i bistånd till FN-organ
+• Domstol stoppar försäljning av Metas AI-glasögon i Nederländerna
+• OpenAI återupptar omstridda AI-modellen EIM-1
+• SpaceX bekräftar att Starlink ströps i Ukraina
+• Nissan-aktien rusar efter uppgifter om samtal med Toyota och Honda
+• Tesla levererar första Cybercab till privat köpare</description>
+      <content:encoded><![CDATA[<ul><li>Julvapenvila i Ukraina – båda sidor anklagar varandra för brott</li><li>Minst 27 döda i självmordsdåd på begravning i Pakistan</li><li>Trump: besked om militära åtgärder mot Kuba inom veckor</li><li>Oväder slår mot julresandet i USA</li><li>Regeringen fryser 4,4 miljarder i bistånd till FN-organ</li><li>Domstol stoppar försäljning av Metas AI-glasögon i Nederländerna</li><li>OpenAI återupptar omstridda AI-modellen EIM-1</li><li>SpaceX bekräftar att Starlink ströps i Ukraina</li><li>Nissan-aktien rusar efter uppgifter om samtal med Toyota och Honda</li><li>Tesla levererar första Cybercab till privat köpare</li></ul>]]></content:encoded>
+      <itunes:summary>• Julvapenvila i Ukraina – båda sidor anklagar varandra för brott
+• Minst 27 döda i självmordsdåd på begravning i Pakistan
+• Trump: besked om militära åtgärder mot Kuba inom veckor
+• Oväder slår mot julresandet i USA
+• Regeringen fryser 4,4 miljarder i bistånd till FN-organ
+• Domstol stoppar försäljning av Metas AI-glasögon i Nederländerna
+• OpenAI återupptar omstridda AI-modellen EIM-1
+• SpaceX bekräftar att Starlink ströps i Ukraina
+• Nissan-aktien rusar efter uppgifter om samtal med Toyota och Honda
+• Tesla levererar första Cybercab till privat köpare</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-25-002091dd.mp3" length="5626700" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-25-002091dd</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – torsdag 24 december 2026</title>
       <description>• Kraftiga ryska attacker mot Ukraina innan julens vapenvila
@@ -448,42 +478,6 @@
       <guid isPermaLink="false">morning-news-2026-12-08-c224ffb8</guid>
       <pubDate>Tue, 08 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:00</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – måndag 7 december 2026</title>
-      <description>• Budgeten väntas gå igenom på onsdag trots helgens förvirring
-• Krav på att Magdalena Andersson avgår
-• 15-årig pojke skjuten till döds i Jordbro
-• Säpo utreder intrång i Ebba Buschs hem
-• Musikhjälpen slog rekord med över 71 miljoner
-• Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut
-• Zelenskyj vill att USA byter taktik mot Ryssland
-• Fed väntas höja räntan på onsdag
-• LG Energy Solution stoppar all produktion efter cyberattack
-• AI-modeller hittade svagheter i internets kryptering
-• Nvidia-skandalen: inga bevis för brott men utredningen fortsätter
-• Meta har stängt 1,5 miljoner konton för australiska barn
-• Tidal tar bort 29 miljoner AI-låtar</description>
-      <content:encoded><![CDATA[<ul><li>Budgeten väntas gå igenom på onsdag trots helgens förvirring</li><li>Krav på att Magdalena Andersson avgår</li><li>15-årig pojke skjuten till döds i Jordbro</li><li>Säpo utreder intrång i Ebba Buschs hem</li><li>Musikhjälpen slog rekord med över 71 miljoner</li><li>Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut</li><li>Zelenskyj vill att USA byter taktik mot Ryssland</li><li>Fed väntas höja räntan på onsdag</li><li>LG Energy Solution stoppar all produktion efter cyberattack</li><li>AI-modeller hittade svagheter i internets kryptering</li><li>Nvidia-skandalen: inga bevis för brott men utredningen fortsätter</li><li>Meta har stängt 1,5 miljoner konton för australiska barn</li><li>Tidal tar bort 29 miljoner AI-låtar</li></ul>]]></content:encoded>
-      <itunes:summary>• Budgeten väntas gå igenom på onsdag trots helgens förvirring
-• Krav på att Magdalena Andersson avgår
-• 15-årig pojke skjuten till döds i Jordbro
-• Säpo utreder intrång i Ebba Buschs hem
-• Musikhjälpen slog rekord med över 71 miljoner
-• Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut
-• Zelenskyj vill att USA byter taktik mot Ryssland
-• Fed väntas höja räntan på onsdag
-• LG Energy Solution stoppar all produktion efter cyberattack
-• AI-modeller hittade svagheter i internets kryptering
-• Nvidia-skandalen: inga bevis för brott men utredningen fortsätter
-• Meta har stängt 1,5 miljoner konton för australiska barn
-• Tidal tar bort 29 miljoner AI-låtar</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-07-a136a75b.mp3" length="5178284" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-07-a136a75b</guid>
-      <pubDate>Mon, 07 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

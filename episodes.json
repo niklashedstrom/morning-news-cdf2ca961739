@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-25",
+    "file": "episodes/morning-news-2026-12-25-002091dd.mp3",
+    "title": "Morgonnyheter – fredag 25 december 2026",
+    "headlines": [
+      "Julvapenvila i Ukraina – båda sidor anklagar varandra för brott",
+      "Minst 27 döda i självmordsdåd på begravning i Pakistan",
+      "Trump: besked om militära åtgärder mot Kuba inom veckor",
+      "Oväder slår mot julresandet i USA",
+      "Regeringen fryser 4,4 miljarder i bistånd till FN-organ",
+      "Domstol stoppar försäljning av Metas AI-glasögon i Nederländerna",
+      "OpenAI återupptar omstridda AI-modellen EIM-1",
+      "SpaceX bekräftar att Starlink ströps i Ukraina",
+      "Nissan-aktien rusar efter uppgifter om samtal med Toyota och Honda",
+      "Tesla levererar första Cybercab till privat köpare"
+    ],
+    "duration": 469,
+    "size": 5626700,
+    "pub": "2026-12-25T07:00:00+01:00",
+    "guid": "morning-news-2026-12-25-002091dd"
+  },
+  {
     "date": "2026-12-24",
     "file": "episodes/morning-news-2026-12-24-e279cf46.mp3",
     "title": "Morgonnyheter – torsdag 24 december 2026",
@@ -295,29 +316,5 @@
     "size": 5038604,
     "pub": "2026-12-08T07:00:00+01:00",
     "guid": "morning-news-2026-12-08-c224ffb8"
-  },
-  {
-    "date": "2026-12-07",
-    "file": "episodes/morning-news-2026-12-07-a136a75b.mp3",
-    "title": "Morgonnyheter – måndag 7 december 2026",
-    "headlines": [
-      "Budgeten väntas gå igenom på onsdag trots helgens förvirring",
-      "Krav på att Magdalena Andersson avgår",
-      "15-årig pojke skjuten till döds i Jordbro",
-      "Säpo utreder intrång i Ebba Buschs hem",
-      "Musikhjälpen slog rekord med över 71 miljoner",
-      "Eisenkot har bildat regering i Israel – Netanyahu kan vara på väg ut",
-      "Zelenskyj vill att USA byter taktik mot Ryssland",
-      "Fed väntas höja räntan på onsdag",
-      "LG Energy Solution stoppar all produktion efter cyberattack",
-      "AI-modeller hittade svagheter i internets kryptering",
-      "Nvidia-skandalen: inga bevis för brott men utredningen fortsätter",
-      "Meta har stängt 1,5 miljoner konton för australiska barn",
-      "Tidal tar bort 29 miljoner AI-låtar"
-    ],
-    "duration": 431,
-    "size": 5178284,
-    "pub": "2026-12-07T07:00:00+01:00",
-    "guid": "morning-news-2026-12-07-a136a75b"
   }
 ]
