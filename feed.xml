@@ -6,13 +6,49 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:03:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:06:52 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – måndag 28 december 2026</title>
+      <description>• Två skjutna ihjäl i Tallkrogen – en var polisanställd
+• Återstarten av Ringhals 3 försenas igen
+• Studentstödde Saicic vinner Serbiens presidentval
+• Caricom erbjuder medling när USA–Kuba-krisen skärps
+• Israel bombar Bekaadalen efter dödandet av Hizbollahbefälhavare
+• Ukraina anfaller Ryssland med egna robotar – Zelensky varnar för storanfall
+• Sheikh Hasina vill återvända till Bangladesh trots dödsdom
+• Chipexportlagen blir lag utan Trumps underskrift
+• Google spärrar Gemini mot kryptoknäckning
+• Mistral bekräftar intrång i AI-sandlådor
+• SK Hynix först med massproduktion av HBM4E
+• Rekordpris på kreditförsäkring för AI-jättarnas skulder
+• Våg av AI-drivna cyberattacker i Asien</description>
+      <content:encoded><![CDATA[<ul><li>Två skjutna ihjäl i Tallkrogen – en var polisanställd</li><li>Återstarten av Ringhals 3 försenas igen</li><li>Studentstödde Saicic vinner Serbiens presidentval</li><li>Caricom erbjuder medling när USA–Kuba-krisen skärps</li><li>Israel bombar Bekaadalen efter dödandet av Hizbollahbefälhavare</li><li>Ukraina anfaller Ryssland med egna robotar – Zelensky varnar för storanfall</li><li>Sheikh Hasina vill återvända till Bangladesh trots dödsdom</li><li>Chipexportlagen blir lag utan Trumps underskrift</li><li>Google spärrar Gemini mot kryptoknäckning</li><li>Mistral bekräftar intrång i AI-sandlådor</li><li>SK Hynix först med massproduktion av HBM4E</li><li>Rekordpris på kreditförsäkring för AI-jättarnas skulder</li><li>Våg av AI-drivna cyberattacker i Asien</li></ul>]]></content:encoded>
+      <itunes:summary>• Två skjutna ihjäl i Tallkrogen – en var polisanställd
+• Återstarten av Ringhals 3 försenas igen
+• Studentstödde Saicic vinner Serbiens presidentval
+• Caricom erbjuder medling när USA–Kuba-krisen skärps
+• Israel bombar Bekaadalen efter dödandet av Hizbollahbefälhavare
+• Ukraina anfaller Ryssland med egna robotar – Zelensky varnar för storanfall
+• Sheikh Hasina vill återvända till Bangladesh trots dödsdom
+• Chipexportlagen blir lag utan Trumps underskrift
+• Google spärrar Gemini mot kryptoknäckning
+• Mistral bekräftar intrång i AI-sandlådor
+• SK Hynix först med massproduktion av HBM4E
+• Rekordpris på kreditförsäkring för AI-jättarnas skulder
+• Våg av AI-drivna cyberattacker i Asien</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-28-bc89ecfe.mp3" length="5486732" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-28-bc89ecfe</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – fredag 25 december 2026</title>
       <description>• Julvapenvila i Ukraina – båda sidor anklagar varandra för brott
@@ -442,42 +478,6 @@
       <guid isPermaLink="false">morning-news-2026-12-09-f6af3ae2</guid>
       <pubDate>Wed, 09 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:08:08</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – tisdag 8 december 2026</title>
-      <description>• Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder
-• Stegras långivare tar in krisrådgivare
-• Pojke skjuten till döds i Jordbro
-• Zelenskyj leder toppmöte om civilt försvar i Finland
-• Eisenkot bildar regering i Israel – förtroendeomröstning väntar
-• Amerikanskt F-16 sköts ned av eget flyg vid Hormuz
-• Fed ger räntebesked på onsdag
-• Tesla och SpaceX avbryter fusionssamtal
-• AI hittar svaghet i kryptering – Bitcoin skakas
-• Nvidia skjuter upp rapport efter brister i kontrollerna
-• YouTube slutar betala för AI-musik
-• Storbritannien förbjuder sociala medier för under 16
-• Cyberattack stoppade LG:s batterifabriker</description>
-      <content:encoded><![CDATA[<ul><li>Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder</li><li>Stegras långivare tar in krisrådgivare</li><li>Pojke skjuten till döds i Jordbro</li><li>Zelenskyj leder toppmöte om civilt försvar i Finland</li><li>Eisenkot bildar regering i Israel – förtroendeomröstning väntar</li><li>Amerikanskt F-16 sköts ned av eget flyg vid Hormuz</li><li>Fed ger räntebesked på onsdag</li><li>Tesla och SpaceX avbryter fusionssamtal</li><li>AI hittar svaghet i kryptering – Bitcoin skakas</li><li>Nvidia skjuter upp rapport efter brister i kontrollerna</li><li>YouTube slutar betala för AI-musik</li><li>Storbritannien förbjuder sociala medier för under 16</li><li>Cyberattack stoppade LG:s batterifabriker</li></ul>]]></content:encoded>
-      <itunes:summary>• Åklagare bekräftar intrång hos Ebba Busch – Säpo utreder
-• Stegras långivare tar in krisrådgivare
-• Pojke skjuten till döds i Jordbro
-• Zelenskyj leder toppmöte om civilt försvar i Finland
-• Eisenkot bildar regering i Israel – förtroendeomröstning väntar
-• Amerikanskt F-16 sköts ned av eget flyg vid Hormuz
-• Fed ger räntebesked på onsdag
-• Tesla och SpaceX avbryter fusionssamtal
-• AI hittar svaghet i kryptering – Bitcoin skakas
-• Nvidia skjuter upp rapport efter brister i kontrollerna
-• YouTube slutar betala för AI-musik
-• Storbritannien förbjuder sociala medier för under 16
-• Cyberattack stoppade LG:s batterifabriker</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-08-c224ffb8.mp3" length="5038604" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-08-c224ffb8</guid>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
