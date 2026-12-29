@@ -6,13 +6,43 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:06:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:08:49 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – tisdag 29 december 2026</title>
+      <description>• USA bombar militära mål i Havanna – Kuba kräver möte i säkerhetsrådet
+• Putin medger: rysk kryssningsrobot sköts ner över Finland
+• Ukraina: nya ryska attacker efter julvilan – nyårsvapenvila och fångutbyte väntar
+• Israel dödar Hizbollahbefälhavare, Iran avvisar USA:s samtalsvillkor
+• Två tonåringar anhållna för dubbelmordet i Tallkrogen
+• USA:s nya chiplag träder i kraft utan Trumps underskrift
+• Singapore åtalar Megaspeed för Nvidia-servrar
+• Kina behandlar sin första heltäckande AI-lag
+• Ant Group-grundade Robbyant tar in 840 miljoner dollar
+• Anthropic tar bort dold modul ur Claudes datorapp</description>
+      <content:encoded><![CDATA[<ul><li>USA bombar militära mål i Havanna – Kuba kräver möte i säkerhetsrådet</li><li>Putin medger: rysk kryssningsrobot sköts ner över Finland</li><li>Ukraina: nya ryska attacker efter julvilan – nyårsvapenvila och fångutbyte väntar</li><li>Israel dödar Hizbollahbefälhavare, Iran avvisar USA:s samtalsvillkor</li><li>Två tonåringar anhållna för dubbelmordet i Tallkrogen</li><li>USA:s nya chiplag träder i kraft utan Trumps underskrift</li><li>Singapore åtalar Megaspeed för Nvidia-servrar</li><li>Kina behandlar sin första heltäckande AI-lag</li><li>Ant Group-grundade Robbyant tar in 840 miljoner dollar</li><li>Anthropic tar bort dold modul ur Claudes datorapp</li></ul>]]></content:encoded>
+      <itunes:summary>• USA bombar militära mål i Havanna – Kuba kräver möte i säkerhetsrådet
+• Putin medger: rysk kryssningsrobot sköts ner över Finland
+• Ukraina: nya ryska attacker efter julvilan – nyårsvapenvila och fångutbyte väntar
+• Israel dödar Hizbollahbefälhavare, Iran avvisar USA:s samtalsvillkor
+• Två tonåringar anhållna för dubbelmordet i Tallkrogen
+• USA:s nya chiplag träder i kraft utan Trumps underskrift
+• Singapore åtalar Megaspeed för Nvidia-servrar
+• Kina behandlar sin första heltäckande AI-lag
+• Ant Group-grundade Robbyant tar in 840 miljoner dollar
+• Anthropic tar bort dold modul ur Claudes datorapp</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-29-3a3b0543.mp3" length="4860332" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-29-3a3b0543</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:06:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – måndag 28 december 2026</title>
       <description>• Två skjutna ihjäl i Tallkrogen – en var polisanställd
@@ -444,40 +474,6 @@
       <guid isPermaLink="false">morning-news-2026-12-10-0c28675d</guid>
       <pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:53</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – onsdag 9 december 2026</title>
-      <description>• Riksdagen röstar om övergångsbudgeten i dag
-• Man åtalas för Irankopplade terrorplaner mot synagoga i Malmö
-• AfD leder en tysk delstat för första gången
-• Iran påstår minsprängningar i Hormuzsundet – USA förnekar
-• Fed väntas höja räntan – nedstängningshot i USA
-• Nya ryska drönarattacker mot Ukraina
-• New York Times stämmer Musks AI-bolag över Grok
-• Tesla och SpaceX avbryter fusionssamtal – Teslaaktien rasar
-• Nvidia granskas i Washington
-• Meta lanserar AI-agenten Muse i EU
-• DoorDash drabbat av jätteintrång
-• Nasa släpper första bilderna från Romanteleskopet</description>
-      <content:encoded><![CDATA[<ul><li>Riksdagen röstar om övergångsbudgeten i dag</li><li>Man åtalas för Irankopplade terrorplaner mot synagoga i Malmö</li><li>AfD leder en tysk delstat för första gången</li><li>Iran påstår minsprängningar i Hormuzsundet – USA förnekar</li><li>Fed väntas höja räntan – nedstängningshot i USA</li><li>Nya ryska drönarattacker mot Ukraina</li><li>New York Times stämmer Musks AI-bolag över Grok</li><li>Tesla och SpaceX avbryter fusionssamtal – Teslaaktien rasar</li><li>Nvidia granskas i Washington</li><li>Meta lanserar AI-agenten Muse i EU</li><li>DoorDash drabbat av jätteintrång</li><li>Nasa släpper första bilderna från Romanteleskopet</li></ul>]]></content:encoded>
-      <itunes:summary>• Riksdagen röstar om övergångsbudgeten i dag
-• Man åtalas för Irankopplade terrorplaner mot synagoga i Malmö
-• AfD leder en tysk delstat för första gången
-• Iran påstår minsprängningar i Hormuzsundet – USA förnekar
-• Fed väntas höja räntan – nedstängningshot i USA
-• Nya ryska drönarattacker mot Ukraina
-• New York Times stämmer Musks AI-bolag över Grok
-• Tesla och SpaceX avbryter fusionssamtal – Teslaaktien rasar
-• Nvidia granskas i Washington
-• Meta lanserar AI-agenten Muse i EU
-• DoorDash drabbat av jätteintrång
-• Nasa släpper första bilderna från Romanteleskopet</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-09-f6af3ae2.mp3" length="5853932" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-09-f6af3ae2</guid>
-      <pubDate>Wed, 09 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:08:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

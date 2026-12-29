@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-29",
+    "file": "episodes/morning-news-2026-12-29-3a3b0543.mp3",
+    "title": "Morgonnyheter – tisdag 29 december 2026",
+    "headlines": [
+      "USA bombar militära mål i Havanna – Kuba kräver möte i säkerhetsrådet",
+      "Putin medger: rysk kryssningsrobot sköts ner över Finland",
+      "Ukraina: nya ryska attacker efter julvilan – nyårsvapenvila och fångutbyte väntar",
+      "Israel dödar Hizbollahbefälhavare, Iran avvisar USA:s samtalsvillkor",
+      "Två tonåringar anhållna för dubbelmordet i Tallkrogen",
+      "USA:s nya chiplag träder i kraft utan Trumps underskrift",
+      "Singapore åtalar Megaspeed för Nvidia-servrar",
+      "Kina behandlar sin första heltäckande AI-lag",
+      "Ant Group-grundade Robbyant tar in 840 miljoner dollar",
+      "Anthropic tar bort dold modul ur Claudes datorapp"
+    ],
+    "duration": 405,
+    "size": 4860332,
+    "pub": "2026-12-29T07:00:00+01:00",
+    "guid": "morning-news-2026-12-29-3a3b0543"
+  },
+  {
     "date": "2026-12-28",
     "file": "episodes/morning-news-2026-12-28-bc89ecfe.mp3",
     "title": "Morgonnyheter – måndag 28 december 2026",
@@ -293,28 +314,5 @@
     "size": 5676524,
     "pub": "2026-12-10T07:00:00+01:00",
     "guid": "morning-news-2026-12-10-0c28675d"
-  },
-  {
-    "date": "2026-12-09",
-    "file": "episodes/morning-news-2026-12-09-f6af3ae2.mp3",
-    "title": "Morgonnyheter – onsdag 9 december 2026",
-    "headlines": [
-      "Riksdagen röstar om övergångsbudgeten i dag",
-      "Man åtalas för Irankopplade terrorplaner mot synagoga i Malmö",
-      "AfD leder en tysk delstat för första gången",
-      "Iran påstår minsprängningar i Hormuzsundet – USA förnekar",
-      "Fed väntas höja räntan – nedstängningshot i USA",
-      "Nya ryska drönarattacker mot Ukraina",
-      "New York Times stämmer Musks AI-bolag över Grok",
-      "Tesla och SpaceX avbryter fusionssamtal – Teslaaktien rasar",
-      "Nvidia granskas i Washington",
-      "Meta lanserar AI-agenten Muse i EU",
-      "DoorDash drabbat av jätteintrång",
-      "Nasa släpper första bilderna från Romanteleskopet"
-    ],
-    "duration": 488,
-    "size": 5853932,
-    "pub": "2026-12-09T07:00:00+01:00",
-    "guid": "morning-news-2026-12-09-f6af3ae2"
   }
 ]
