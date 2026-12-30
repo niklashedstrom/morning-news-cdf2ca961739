@@ -6,13 +6,43 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:08:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:12:27 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – onsdag 30 december 2026</title>
+      <description>• Hård kritik mot USA:s attack på Kuba i FN:s säkerhetsråd
+• Socialdemokraterna kritiserar Ebba Busch för hållningen till Kuba
+• Uppgifter: Trump överväger nya anfall mot Iran
+• Zelenskyj varnar för rysk robotattack före nyårsvapenvilan
+• Ukraina och Ryssland byter 1 400 fångar
+• Tonåringar häktade för dubbelmordet i Tallkrogen
+• Hackare stal kod till Googles Gemini-modeller
+• Sony får träna AI på Playstation-användares data
+• Chipaktier föll – Micron ledde nedgången
+• Investerare tvivlar på OpenAI:s börsplaner</description>
+      <content:encoded><![CDATA[<ul><li>Hård kritik mot USA:s attack på Kuba i FN:s säkerhetsråd</li><li>Socialdemokraterna kritiserar Ebba Busch för hållningen till Kuba</li><li>Uppgifter: Trump överväger nya anfall mot Iran</li><li>Zelenskyj varnar för rysk robotattack före nyårsvapenvilan</li><li>Ukraina och Ryssland byter 1 400 fångar</li><li>Tonåringar häktade för dubbelmordet i Tallkrogen</li><li>Hackare stal kod till Googles Gemini-modeller</li><li>Sony får träna AI på Playstation-användares data</li><li>Chipaktier föll – Micron ledde nedgången</li><li>Investerare tvivlar på OpenAI:s börsplaner</li></ul>]]></content:encoded>
+      <itunes:summary>• Hård kritik mot USA:s attack på Kuba i FN:s säkerhetsråd
+• Socialdemokraterna kritiserar Ebba Busch för hållningen till Kuba
+• Uppgifter: Trump överväger nya anfall mot Iran
+• Zelenskyj varnar för rysk robotattack före nyårsvapenvilan
+• Ukraina och Ryssland byter 1 400 fångar
+• Tonåringar häktade för dubbelmordet i Tallkrogen
+• Hackare stal kod till Googles Gemini-modeller
+• Sony får träna AI på Playstation-användares data
+• Chipaktier föll – Micron ledde nedgången
+• Investerare tvivlar på OpenAI:s börsplaner</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-30-7bff8f05.mp3" length="5034860" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-30-7bff8f05</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – tisdag 29 december 2026</title>
       <description>• USA bombar militära mål i Havanna – Kuba kräver möte i säkerhetsrådet
@@ -440,40 +470,6 @@
       <guid isPermaLink="false">morning-news-2026-12-11-fb656182</guid>
       <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:07:42</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – torsdag 10 december 2026</title>
-      <description>• Riksdagen klubbade budgetramarna med SD:s stöd
-• EU:s energiministrar diskuterar lägre nätavgifter
-• Nobeldagen i Stockholm och Oslo
-• Knesset röstar om Eisenkot-regering som kan fälla Netanyahu
-• Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul
-• USA:s representanthus röstade för tillfällig budget
-• WHO vill ha vapenvila för att stoppa ebola i Kongo
-• Anthropic förbjuder Claude att knäcka kryptering
-• Nvidia i blåsväder om Kina – Huang förhörs i kongressen
-• Brittisk utredning mot Meta om AI-agenter på Whatsapp
-• Google lanserar bildmodellen Nano Banana 3
-• Spotify skär ner 5 procent av personalen</description>
-      <content:encoded><![CDATA[<ul><li>Riksdagen klubbade budgetramarna med SD:s stöd</li><li>EU:s energiministrar diskuterar lägre nätavgifter</li><li>Nobeldagen i Stockholm och Oslo</li><li>Knesset röstar om Eisenkot-regering som kan fälla Netanyahu</li><li>Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul</li><li>USA:s representanthus röstade för tillfällig budget</li><li>WHO vill ha vapenvila för att stoppa ebola i Kongo</li><li>Anthropic förbjuder Claude att knäcka kryptering</li><li>Nvidia i blåsväder om Kina – Huang förhörs i kongressen</li><li>Brittisk utredning mot Meta om AI-agenter på Whatsapp</li><li>Google lanserar bildmodellen Nano Banana 3</li><li>Spotify skär ner 5 procent av personalen</li></ul>]]></content:encoded>
-      <itunes:summary>• Riksdagen klubbade budgetramarna med SD:s stöd
-• EU:s energiministrar diskuterar lägre nätavgifter
-• Nobeldagen i Stockholm och Oslo
-• Knesset röstar om Eisenkot-regering som kan fälla Netanyahu
-• Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul
-• USA:s representanthus röstade för tillfällig budget
-• WHO vill ha vapenvila för att stoppa ebola i Kongo
-• Anthropic förbjuder Claude att knäcka kryptering
-• Nvidia i blåsväder om Kina – Huang förhörs i kongressen
-• Brittisk utredning mot Meta om AI-agenter på Whatsapp
-• Google lanserar bildmodellen Nano Banana 3
-• Spotify skär ner 5 procent av personalen</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-10-0c28675d.mp3" length="5676524" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-10-0c28675d</guid>
-      <pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:53</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-30",
+    "file": "episodes/morning-news-2026-12-30-7bff8f05.mp3",
+    "title": "Morgonnyheter – onsdag 30 december 2026",
+    "headlines": [
+      "Hård kritik mot USA:s attack på Kuba i FN:s säkerhetsråd",
+      "Socialdemokraterna kritiserar Ebba Busch för hållningen till Kuba",
+      "Uppgifter: Trump överväger nya anfall mot Iran",
+      "Zelenskyj varnar för rysk robotattack före nyårsvapenvilan",
+      "Ukraina och Ryssland byter 1 400 fångar",
+      "Tonåringar häktade för dubbelmordet i Tallkrogen",
+      "Hackare stal kod till Googles Gemini-modeller",
+      "Sony får träna AI på Playstation-användares data",
+      "Chipaktier föll – Micron ledde nedgången",
+      "Investerare tvivlar på OpenAI:s börsplaner"
+    ],
+    "duration": 419,
+    "size": 5034860,
+    "pub": "2026-12-30T07:00:00+01:00",
+    "guid": "morning-news-2026-12-30-7bff8f05"
+  },
+  {
     "date": "2026-12-29",
     "file": "episodes/morning-news-2026-12-29-3a3b0543.mp3",
     "title": "Morgonnyheter – tisdag 29 december 2026",
@@ -291,28 +312,5 @@
     "size": 5547788,
     "pub": "2026-12-11T07:00:00+01:00",
     "guid": "morning-news-2026-12-11-fb656182"
-  },
-  {
-    "date": "2026-12-10",
-    "file": "episodes/morning-news-2026-12-10-0c28675d.mp3",
-    "title": "Morgonnyheter – torsdag 10 december 2026",
-    "headlines": [
-      "Riksdagen klubbade budgetramarna med SD:s stöd",
-      "EU:s energiministrar diskuterar lägre nätavgifter",
-      "Nobeldagen i Stockholm och Oslo",
-      "Knesset röstar om Eisenkot-regering som kan fälla Netanyahu",
-      "Ryska storangrepp mot Ukraina – hopp om fångutbyte före jul",
-      "USA:s representanthus röstade för tillfällig budget",
-      "WHO vill ha vapenvila för att stoppa ebola i Kongo",
-      "Anthropic förbjuder Claude att knäcka kryptering",
-      "Nvidia i blåsväder om Kina – Huang förhörs i kongressen",
-      "Brittisk utredning mot Meta om AI-agenter på Whatsapp",
-      "Google lanserar bildmodellen Nano Banana 3",
-      "Spotify skär ner 5 procent av personalen"
-    ],
-    "duration": 473,
-    "size": 5676524,
-    "pub": "2026-12-10T07:00:00+01:00",
-    "guid": "morning-news-2026-12-10-0c28675d"
   }
 ]
