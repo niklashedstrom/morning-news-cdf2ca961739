@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-31",
+    "file": "episodes/morning-news-2026-12-31-92c4674f.mp3",
+    "title": "Morgonnyheter – torsdag 31 december 2026",
+    "headlines": [
+      "Vapenvila i Ukraina efter massiv rysk attack",
+      "Fångutväxling och nya samtal mellan Trump och Putin",
+      "Kuba bryter med USA – amerikaner uppmanas lämna ön",
+      "Huthierna angriper Saudiarabien",
+      "Elstöd för december – bara i elområde fyra",
+      "Sabotagemisstänkt i Karlskoga släppt",
+      "Brand vid äldreboende i Löddeköpinge",
+      "Milt och blött nyårsväder i söder",
+      "Hackare stal kod till Googles Gemini – Anthropic stoppade liknande försök",
+      "Snap betalar 350 miljoner dollar i uppgörelse om beroende",
+      "Tuffare villkor för OpenAI:s chipfinansiering",
+      "Fem tech-chefer ska vittna i kongressen om AI"
+    ],
+    "duration": 462,
+    "size": 5546636,
+    "pub": "2026-12-31T07:00:00+01:00",
+    "guid": "morning-news-2026-12-31-92c4674f"
+  },
+  {
     "date": "2026-12-30",
     "file": "episodes/morning-news-2026-12-30-7bff8f05.mp3",
     "title": "Morgonnyheter – onsdag 30 december 2026",
@@ -291,26 +314,5 @@
     "size": 5829740,
     "pub": "2026-12-14T07:00:00+01:00",
     "guid": "morning-news-2026-12-14-2a1aca95"
-  },
-  {
-    "date": "2026-12-11",
-    "file": "episodes/morning-news-2026-12-11-fb656182.mp3",
-    "title": "Morgonnyheter – fredag 11 december 2026",
-    "headlines": [
-      "Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten",
-      "Putin hävdar stora erövringar i Ukraina på årliga presskonferensen",
-      "Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro",
-      "Två miljarder till nytt energistöd för hushåll",
-      "Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset",
-      "Anthropics Dario Amodei utsedd till årets person av Time",
-      "Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning",
-      "Spotify varslar 400 anställda",
-      "Google rullar ut Gemini-agenten till företag globalt",
-      "Rivian visar förarlösa D2 för Uber"
-    ],
-    "duration": 462,
-    "size": 5547788,
-    "pub": "2026-12-11T07:00:00+01:00",
-    "guid": "morning-news-2026-12-11-fb656182"
   }
 ]

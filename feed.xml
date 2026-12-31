@@ -6,13 +6,47 @@
     <atom:link href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kort morgonsändning varje vardag: de viktigaste nyheterna från Sverige och världen, plus tech.</description>
     <language>sv</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:12:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:14:12 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:image href="https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png"/>
     <image><url>https://niklashedstrom.github.io/morning-news-cdf2ca961739/cover.png</url><title>Morgonnyheter för Niklas</title><link>https://niklashedstrom.github.io/morning-news-cdf2ca961739/</link></image>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morgonnyheter – torsdag 31 december 2026</title>
+      <description>• Vapenvila i Ukraina efter massiv rysk attack
+• Fångutväxling och nya samtal mellan Trump och Putin
+• Kuba bryter med USA – amerikaner uppmanas lämna ön
+• Huthierna angriper Saudiarabien
+• Elstöd för december – bara i elområde fyra
+• Sabotagemisstänkt i Karlskoga släppt
+• Brand vid äldreboende i Löddeköpinge
+• Milt och blött nyårsväder i söder
+• Hackare stal kod till Googles Gemini – Anthropic stoppade liknande försök
+• Snap betalar 350 miljoner dollar i uppgörelse om beroende
+• Tuffare villkor för OpenAI:s chipfinansiering
+• Fem tech-chefer ska vittna i kongressen om AI</description>
+      <content:encoded><![CDATA[<ul><li>Vapenvila i Ukraina efter massiv rysk attack</li><li>Fångutväxling och nya samtal mellan Trump och Putin</li><li>Kuba bryter med USA – amerikaner uppmanas lämna ön</li><li>Huthierna angriper Saudiarabien</li><li>Elstöd för december – bara i elområde fyra</li><li>Sabotagemisstänkt i Karlskoga släppt</li><li>Brand vid äldreboende i Löddeköpinge</li><li>Milt och blött nyårsväder i söder</li><li>Hackare stal kod till Googles Gemini – Anthropic stoppade liknande försök</li><li>Snap betalar 350 miljoner dollar i uppgörelse om beroende</li><li>Tuffare villkor för OpenAI:s chipfinansiering</li><li>Fem tech-chefer ska vittna i kongressen om AI</li></ul>]]></content:encoded>
+      <itunes:summary>• Vapenvila i Ukraina efter massiv rysk attack
+• Fångutväxling och nya samtal mellan Trump och Putin
+• Kuba bryter med USA – amerikaner uppmanas lämna ön
+• Huthierna angriper Saudiarabien
+• Elstöd för december – bara i elområde fyra
+• Sabotagemisstänkt i Karlskoga släppt
+• Brand vid äldreboende i Löddeköpinge
+• Milt och blött nyårsväder i söder
+• Hackare stal kod till Googles Gemini – Anthropic stoppade liknande försök
+• Snap betalar 350 miljoner dollar i uppgörelse om beroende
+• Tuffare villkor för OpenAI:s chipfinansiering
+• Fem tech-chefer ska vittna i kongressen om AI</itunes:summary>
+      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-31-92c4674f.mp3" length="5546636" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-news-2026-12-31-92c4674f</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>00:07:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morgonnyheter – onsdag 30 december 2026</title>
       <description>• Hård kritik mot USA:s attack på Kuba i FN:s säkerhetsråd
@@ -440,36 +474,6 @@
       <guid isPermaLink="false">morning-news-2026-12-14-2a1aca95</guid>
       <pubDate>Mon, 14 Dec 2026 07:00:00 +0100</pubDate>
       <itunes:duration>00:08:06</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Morgonnyheter – fredag 11 december 2026</title>
-      <description>• Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten
-• Putin hävdar stora erövringar i Ukraina på årliga presskonferensen
-• Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro
-• Två miljarder till nytt energistöd för hushåll
-• Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset
-• Anthropics Dario Amodei utsedd till årets person av Time
-• Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning
-• Spotify varslar 400 anställda
-• Google rullar ut Gemini-agenten till företag globalt
-• Rivian visar förarlösa D2 för Uber</description>
-      <content:encoded><![CDATA[<ul><li>Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten</li><li>Putin hävdar stora erövringar i Ukraina på årliga presskonferensen</li><li>Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro</li><li>Två miljarder till nytt energistöd för hushåll</li><li>Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset</li><li>Anthropics Dario Amodei utsedd till årets person av Time</li><li>Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning</li><li>Spotify varslar 400 anställda</li><li>Google rullar ut Gemini-agenten till företag globalt</li><li>Rivian visar förarlösa D2 för Uber</li></ul>]]></content:encoded>
-      <itunes:summary>• Eisenkot ny premiärminister i Israel – Netanyahu lämnar makten
-• Putin hävdar stora erövringar i Ukraina på årliga presskonferensen
-• Kraftigt börsras på Wall Street efter inflationsbesked och AI-oro
-• Två miljarder till nytt energistöd för hushåll
-• Nobelpriserna delades ut i Stockholm – Anne Carson fick litteraturpriset
-• Anthropics Dario Amodei utsedd till årets person av Time
-• Nvidia sänker Jensen Huangs lön till en dollar mitt i chippgranskning
-• Spotify varslar 400 anställda
-• Google rullar ut Gemini-agenten till företag globalt
-• Rivian visar förarlösa D2 för Uber</itunes:summary>
-      <enclosure url="https://niklashedstrom.github.io/morning-news-cdf2ca961739/episodes/morning-news-2026-12-11-fb656182.mp3" length="5547788" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-news-2026-12-11-fb656182</guid>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
-      <itunes:duration>00:07:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
