@@ -1,5 +1,27 @@
 [
   {
+    "date": "2027-01-01",
+    "file": "episodes/morning-news-2027-01-01-52e6ffd6.mp3",
+    "title": "Morgonnyheter – fredag 1 januari 2027",
+    "headlines": [
+      "Ryssland och Ukraina firar nyår under vapenvila – 700 fångar utväxlade",
+      "Trump överväger nya anfall mot Iran – oljepriset stiger",
+      "Kuba bryter med USA efter anfallet mot Havanna",
+      "Abortens grundlagsskydd och flera nya lagar börjar gälla i dag",
+      "Kristersson: säkerheten regeringens högsta prioritet",
+      "Stökig nyårsnatt på sina håll i Skåne",
+      "Litauen tar över ordförandeskapet i EU",
+      "Hackare stal Gemini-kod hos Google – Anthropic avvärjde försök",
+      "Trump förbjuder vadslagning om krig och död på prediktionsmarknader",
+      "Firefox fick åtta miljoner nya användare tack vare EU-lag",
+      "CES 2027 närmar sig – AI i fokus och stigande minnespriser"
+    ],
+    "duration": 463,
+    "size": 5550956,
+    "pub": "2027-01-01T07:00:00+01:00",
+    "guid": "morning-news-2027-01-01-52e6ffd6"
+  },
+  {
     "date": "2026-12-31",
     "file": "episodes/morning-news-2026-12-31-92c4674f.mp3",
     "title": "Morgonnyheter – torsdag 31 december 2026",
@@ -291,28 +313,5 @@
     "size": 5472908,
     "pub": "2026-12-15T07:00:00+01:00",
     "guid": "morning-news-2026-12-15-26a3efe4"
-  },
-  {
-    "date": "2026-12-14",
-    "file": "episodes/morning-news-2026-12-14-2a1aca95.mp3",
-    "title": "Morgonnyheter – måndag 14 december 2026",
-    "headlines": [
-      "G20-toppmötet i Miami inleds – Xi och Trump möts",
-      "Vapenvilor över helgerna och stor fångutväxling i Ukrainakriget",
-      "Minst 61 döda i jordbävning i Kina",
-      "Explosionerna i Serbien – orsaken fortfarande oklar",
-      "Regeringen vill stoppa höjningen av elskatten",
-      "Nordea spår högre bolåneräntor – räntebesked på onsdag",
-      "Influensan ökar kraftigt inför jul",
-      "Azure-avbrott tvingade IndiGo att ställa in över 270 flyg",
-      "Störningar i Whatsapp, Instagram och Facebook",
-      "Open AI publicerar AI-genererat bevis för Riemannhypotesen",
-      "AI-drivna it-attacker drabbar företag i USA och Asien",
-      "Deepmind lanserar AlphaFold Kinome"
-    ],
-    "duration": 486,
-    "size": 5829740,
-    "pub": "2026-12-14T07:00:00+01:00",
-    "guid": "morning-news-2026-12-14-2a1aca95"
   }
 ]
